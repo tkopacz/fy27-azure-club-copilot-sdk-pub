@@ -1,0 +1,10 @@
+Od: Anna Testowa <anna.testowa@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-12-08 10:45
+Temat: Korekta zaświadczenia o zapłaconych odsetkach
+
+Dzień dobry,
+
+w zaświadczeniu o zapłaconych odsetkach od kredytu brakuje jednego miesiąca (sierpnia 2026), przez co kwota do odliczenia jest zaniżona. Proszę o wystawienie poprawionego zaświadczenia na PESEL 87470400251.
+
+Anna Testowa

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-11T10:05:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>0004078720</NIP>
+      <Nazwa>Coho IT Support sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>0006265107</NIP>
+      <Nazwa>Contoso Sklep sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-11</P_1>
+    <P_2>FA/2026/11/0155</P_2>
+    <P_6>2026-11-11</P_6>
+    <P_13_1>7160.00</P_13_1>
+    <P_14_1>1646.80</P_14_1>
+    <P_15>8806.80</P_15>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Serwis i konserwacja stacji roboczych, listopad 2026 — dział IT</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>3800.00</P_9A>
+      <P_11>3800.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <P_7>Wsparcie techniczne użytkowników (helpdesk), 24 godz. — dział IT</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>24</P_8B>
+      <P_9A>140.00</P_9A>
+      <P_11>3360.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+  </Fa>
+</Faktura>

@@ -1,0 +1,40 @@
+@page "/skrzynka/{id}"
+@model AzureClub.P5.CreditProcess.Pages.RequestModel
+@{
+    ViewData["Title"] = "Prośba " + Model.Id;
+}
+<p><a href="/skrzynka">← lista</a></p>
+@if (Model.Current is null)
+{
+    <p>Nie ma takiej prośby albo została już zamknięta.</p>
+}
+else
+{
+    <h2>@Model.Current.Port — wniosek @Model.Current.ApplicationId</h2>
+    <pre>@Model.Current.ContentJson</pre>
+    @if (Model.Current.Port == Ports.Acceptance)
+    {
+        <form method="post">
+            <label>Autor <input name="Author" value="@Model.Author" required /></label>
+            <label><input type="checkbox" name="Accepted" value="true" checked /> Akceptuję dokument</label>
+            <label>Uwagi <input name="Justification" size="60" /></label>
+            <p><button type="submit">Wyślij</button></p>
+        </form>
+    }
+    else
+    {
+        <form method="post">
+            <label>Decyzja
+                <select name="Kind">
+                    <option value="@nameof(DecisionKind.Yes)">Tak (kwota wnioskowana)</option>
+                    <option value="@nameof(DecisionKind.YesDifferentAmount)">Tak, inna kwota</option>
+                    <option value="@nameof(DecisionKind.No)">Nie</option>
+                </select>
+            </label>
+            <label>Kwota (dla „inna kwota”) <input name="Amount" inputmode="decimal" /></label>
+            <label>Autor <input name="Author" value="@Model.Author" required /></label>
+            <label>Uzasadnienie <input name="Justification" size="60" required /></label>
+            <p><button type="submit">Wyślij decyzję</button></p>
+        </form>
+    }
+}

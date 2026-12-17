@@ -1,0 +1,10 @@
+Od: Jan Przykładowy <jan.przykladowy@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-27 13:02
+Temat: Podwójne obciążenie za jedną transakcję
+
+Dzień dobry,
+
+25 listopada zapłaciłem kartą w sklepie Contoso Sklep sp. z o.o. kwotę 342,90 zł, a z rachunku PL94000000001234567890123456 zniknęła ona dwukrotnie. Proszę o zwrot drugiej płatności.
+
+Jan Przykładowy

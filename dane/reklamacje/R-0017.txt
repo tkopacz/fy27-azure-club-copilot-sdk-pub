@@ -1,0 +1,12 @@
+Od: Piotr Próbny <piotr.probny@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-12-07 02:30
+Temat: Podejrzane logowanie do bankowości internetowej
+
+Szanowni Państwo,
+
+6 grudnia o 02:14 ktoś zalogował się do mojej bankowości internetowej z nieznanego urządzenia; dostałem SMS-y z kodami, których nie zamawiałem. Nie wiem, czy ktoś zdążył wykonać przelew.
+
+Proszę o zablokowanie dostępu i kontakt pod numerem +48 000 768 047. PESEL: 61520304263.
+
+Piotr Próbny

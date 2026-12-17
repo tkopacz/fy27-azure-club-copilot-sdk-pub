@@ -1,0 +1,8 @@
+[
+  {
+    "id": "konsultant-l2",
+    "nazwa": "Konsultant drugiej linii",
+    "rola": "L2",
+    "tokenAhp": "Wartość tokenu AHP pochodzi wyłącznie z konfiguracji lokalnej (Ahp:Token w appsettings.Local.json albo zmienna P3__Ahp__Token); w repozytorium nie ma sekretu."
+  }
+]

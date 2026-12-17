@@ -1,0 +1,15 @@
+nip,nazwa,znany,regula_konto,regula_mpk,regula_kategoria,regula_slowa
+0002084490,Adventure Works Nieruchomości sp. z o.o.,tak,402-06,ADMIN,czynsz,czynsz;opłata eksploatacyjna
+0008708738,Litware Energia S.A.,tak,402-07,ADMIN,energia,energia elektryczna;opłata dystrybucyjna
+0004721908,Northwind Leasing sp. z o.o.,tak,402-08,LOGISTYKA,leasing,rata leasingowa
+0008540598,Woodgrove Telekom sp. z o.o.,tak,402-10,ADMIN,abonament,abonament telefoniczny;abonament internetowy
+0000705775,Proseware Hosting sp. z o.o.,tak,402-03,IT,abonament,abonament hostingowy
+0006823116,Adatum Cloud Services sp. z o.o.,tak,402-03,IT,abonament,abonament platformy chmurowej
+0002743047,Tailspin Serwis sp. z o.o.,tak,,,,
+0008018583,Northwind Logistyka sp. z o.o.,tak,,,,
+0005821492,Fabrikam sp. z o.o.,tak,,,,
+0002995406,Alpine Kurier sp. z o.o.,tak,,,,
+0008442789,Lucerne Academy sp. z o.o.,tak,,,,
+0004078720,Coho IT Support sp. z o.o.,tak,,,,
+0000221988,Wingtip IT sp. z o.o.,nie,,,,
+0004532337,Blue Yonder Consulting sp. z o.o.,nie,,,,

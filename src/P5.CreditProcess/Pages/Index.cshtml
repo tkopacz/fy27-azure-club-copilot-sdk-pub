@@ -1,0 +1,25 @@
+@page "/skrzynka"
+@model AzureClub.P5.CreditProcess.Pages.IndexModel
+@{
+    ViewData["Title"] = "Oczekujące decyzje";
+}
+@if (Model.Requests.Count == 0)
+{
+    <p>Brak oczekujących próśb.</p>
+}
+else
+{
+    <table>
+        <tr><th>Wniosek</th><th>Etap</th><th>Od</th><th></th></tr>
+        @foreach (var p in Model.Requests)
+        {
+            <tr>
+                <td>@p.ApplicationId</td>
+                <td>@p.Port @if (p.Reminded) { <span class="przypomnienie">(przypomnienie)</span> }</td>
+                <td>@p.Created.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                <td><a asp-page="Request" asp-route-id="@p.Id">Otwórz</a></td>
+            </tr>
+        }
+    </table>
+}
+

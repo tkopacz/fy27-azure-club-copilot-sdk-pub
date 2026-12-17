@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\P2.Ksef\P2.Ksef.csproj" />
+    <ProjectReference Include="..\..\dane\Generator\Generator.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Eksporter w pamięci do sprawdzenia śladów i metryk (kryterium 6); wersja spoza centralnej listy. -->
+    <PackageReference Include="OpenTelemetry.Exporter.InMemory" VersionOverride="1.21.0" />
+  </ItemGroup>
+</Project>

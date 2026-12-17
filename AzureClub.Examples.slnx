@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Credit.Agent/Credit.Agent.csproj" />
+    <Project Path="src/Credit.Domain/Credit.Domain.csproj" />
+    <Project Path="src/P0.Start/P0.Start.csproj" />
+    <Project Path="src/P1.Credit/P1.Credit.csproj" />
+    <Project Path="src/P2.Ksef/P2.Ksef.csproj" />
+    <Project Path="src/P3.Tickets/P3.Tickets i AHP.csproj" />
+    <Project Path="src/P4.Factory/P4.Factory.csproj" />
+    <Project Path="src/P5.CreditProcess/P5.CreditProcess.csproj" />
+    <Project Path="src/Shared/Shared.csproj" />
+  </Folder>
+  <Folder Name="/dane/">
+    <Project Path="dane/Generator/Generator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Credit.Agent.Tests/Credit.Agent.Tests.csproj" />
+    <Project Path="tests/Credit.Domain.Tests/Credit.Domain.Tests.csproj" />
+    <Project Path="tests/P0.Start.Tests/P0.Start.Tests.csproj" />
+    <Project Path="tests/P1.Credit.Tests/P1.Credit.Tests.csproj" />
+    <Project Path="tests/P2.Ksef.Tests/P2.Ksef.Tests.csproj" />
+    <Project Path="tests/P3.Tickets.Tests/P3.Tickets.Tests.csproj" />
+    <Project Path="tests/P4.Factory.Tests/P4.Factory.Tests.csproj" />
+    <Project Path="tests/P5.CreditProcess.Tests/P5.CreditProcess.Tests.csproj" />
+    <Project Path="tests/Shared.Tests/Shared.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,102 @@
+[
+  {
+    "plik": "R-0001.txt",
+    "kategoria": "karta",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0002.txt",
+    "kategoria": "przelew",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0003.txt",
+    "kategoria": "kredyt",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0004.txt",
+    "kategoria": "konto",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0005.txt",
+    "kategoria": "inne",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0006.txt",
+    "kategoria": "karta",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0007.txt",
+    "kategoria": "przelew",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0008.txt",
+    "kategoria": "przelew",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0009.txt",
+    "kategoria": "konto",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0010.txt",
+    "kategoria": "kredyt",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0011.txt",
+    "kategoria": "karta",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0012.txt",
+    "kategoria": "konto",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0013.txt",
+    "kategoria": "inne",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0014.txt",
+    "kategoria": "przelew",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0015.txt",
+    "kategoria": "kredyt",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0016.txt",
+    "kategoria": "karta",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0017.txt",
+    "kategoria": "konto",
+    "priorytet": "wysoki"
+  },
+  {
+    "plik": "R-0018.txt",
+    "kategoria": "inne",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0019.txt",
+    "kategoria": "karta",
+    "priorytet": "normalny"
+  },
+  {
+    "plik": "R-0020.txt",
+    "kategoria": "kredyt",
+    "priorytet": "normalny"
+  }
+]

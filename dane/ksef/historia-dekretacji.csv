@@ -1,0 +1,648 @@
+nip,data,opis,konto,mpk
+0002084490,2025-01-15,"Czynsz najmu — biuro Warszawa, styczeń 2025",402-06,ADMIN
+0002084490,2025-03-14,"Czynsz najmu — biuro Warszawa, marzec 2025",402-06,ADMIN
+0002084490,2025-05-13,"Czynsz najmu — biuro Warszawa, maj 2025",402-06,ADMIN
+0002084490,2025-07-11,"Czynsz najmu — biuro Warszawa, lipiec 2025",402-06,ADMIN
+0002084490,2025-09-07,"Czynsz najmu — biuro Warszawa, wrzesień 2025",402-06,ADMIN
+0002084490,2025-11-06,"Czynsz najmu — biuro Warszawa, listopad 2025",402-06,ADMIN
+0002084490,2026-01-05,"Czynsz najmu — biuro Warszawa, styczeń 2026",402-06,ADMIN
+0002084490,2026-03-05,"Czynsz najmu — biuro Warszawa, marzec 2026",402-06,ADMIN
+0002084490,2026-05-02,"Czynsz najmu — biuro Warszawa, maj 2026",402-06,ADMIN
+0002084490,2026-06-30,"Czynsz najmu — biuro Warszawa, czerwiec 2026",402-06,ADMIN
+0002084490,2026-08-29,"Czynsz najmu — biuro Warszawa, sierpień 2026",402-06,ADMIN
+0002084490,2026-10-28,"Czynsz najmu — biuro Warszawa, październik 2026",402-06,ADMIN
+0008708738,2025-01-15,Energia elektryczna — styczeń 2025,402-07,ADMIN
+0008708738,2025-03-15,Energia elektryczna — marzec 2025,402-07,ADMIN
+0008708738,2025-05-12,Energia elektryczna — maj 2025,402-07,ADMIN
+0008708738,2025-07-11,Energia elektryczna — lipiec 2025,402-07,ADMIN
+0008708738,2025-09-08,Energia elektryczna — wrzesień 2025,402-07,ADMIN
+0008708738,2025-11-06,Energia elektryczna — listopad 2025,402-07,ADMIN
+0008708738,2026-01-05,Energia elektryczna — styczeń 2026,402-07,ADMIN
+0008708738,2026-03-05,Energia elektryczna — marzec 2026,402-07,ADMIN
+0008708738,2026-05-02,Energia elektryczna — maj 2026,402-07,ADMIN
+0008708738,2026-06-30,Energia elektryczna — czerwiec 2026,402-07,ADMIN
+0008708738,2026-08-29,Energia elektryczna — sierpień 2026,402-07,ADMIN
+0008708738,2026-10-28,Energia elektryczna — październik 2026,402-07,ADMIN
+0004721908,2025-01-15,"Rata leasingowa — pojazd dostawczy, styczeń 2025",402-08,LOGISTYKA
+0004721908,2025-03-14,"Rata leasingowa — pojazd dostawczy, marzec 2025",402-08,LOGISTYKA
+0004721908,2025-05-12,"Rata leasingowa — pojazd dostawczy, maj 2025",402-08,LOGISTYKA
+0004721908,2025-07-11,"Rata leasingowa — pojazd dostawczy, lipiec 2025",402-08,LOGISTYKA
+0004721908,2025-09-07,"Rata leasingowa — pojazd dostawczy, wrzesień 2025",402-08,LOGISTYKA
+0004721908,2025-11-06,"Rata leasingowa — pojazd dostawczy, listopad 2025",402-08,LOGISTYKA
+0004721908,2026-01-04,"Rata leasingowa — pojazd dostawczy, styczeń 2026",402-08,LOGISTYKA
+0004721908,2026-03-05,"Rata leasingowa — pojazd dostawczy, marzec 2026",402-08,LOGISTYKA
+0004721908,2026-05-02,"Rata leasingowa — pojazd dostawczy, maj 2026",402-08,LOGISTYKA
+0004721908,2026-06-30,"Rata leasingowa — pojazd dostawczy, czerwiec 2026",402-08,LOGISTYKA
+0004721908,2026-08-29,"Rata leasingowa — pojazd dostawczy, sierpień 2026",402-08,LOGISTYKA
+0004721908,2026-10-28,"Rata leasingowa — pojazd dostawczy, październik 2026",402-08,LOGISTYKA
+0008540598,2025-01-15,Abonament telefoniczny i internetowy — styczeń 2025,402-10,ADMIN
+0008540598,2025-03-14,Abonament telefoniczny i internetowy — marzec 2025,402-10,ADMIN
+0008540598,2025-05-13,Abonament telefoniczny i internetowy — maj 2025,402-10,ADMIN
+0008540598,2025-07-10,Abonament telefoniczny i internetowy — lipiec 2025,402-10,ADMIN
+0008540598,2025-09-07,Abonament telefoniczny i internetowy — wrzesień 2025,402-10,ADMIN
+0008540598,2025-11-05,Abonament telefoniczny i internetowy — listopad 2025,402-10,ADMIN
+0008540598,2026-01-04,Abonament telefoniczny i internetowy — styczeń 2026,402-10,ADMIN
+0008540598,2026-03-04,Abonament telefoniczny i internetowy — marzec 2026,402-10,ADMIN
+0008540598,2026-05-02,Abonament telefoniczny i internetowy — maj 2026,402-10,ADMIN
+0008540598,2026-07-01,Abonament telefoniczny i internetowy — lipiec 2026,402-10,ADMIN
+0008540598,2026-08-28,Abonament telefoniczny i internetowy — sierpień 2026,402-10,ADMIN
+0008540598,2026-10-28,Abonament telefoniczny i internetowy — październik 2026,402-10,ADMIN
+0000705775,2025-01-15,Abonament hostingowy — styczeń 2025,402-03,IT
+0000705775,2025-03-14,Abonament hostingowy — marzec 2025,402-03,IT
+0000705775,2025-05-12,Abonament hostingowy — maj 2025,402-03,IT
+0000705775,2025-07-10,Abonament hostingowy — lipiec 2025,402-03,IT
+0000705775,2025-09-08,Abonament hostingowy — wrzesień 2025,402-03,IT
+0000705775,2025-11-05,Abonament hostingowy — listopad 2025,402-03,IT
+0000705775,2026-01-05,Abonament hostingowy — styczeń 2026,402-03,IT
+0000705775,2026-03-04,Abonament hostingowy — marzec 2026,402-03,IT
+0000705775,2026-05-02,Abonament hostingowy — maj 2026,402-03,IT
+0000705775,2026-07-01,Abonament hostingowy — lipiec 2026,402-03,IT
+0000705775,2026-08-28,Abonament hostingowy — sierpień 2026,402-03,IT
+0000705775,2026-10-28,Abonament hostingowy — październik 2026,402-03,IT
+0006823116,2025-01-15,Abonament platformy chmurowej — styczeń 2025,402-03,IT
+0006823116,2025-03-14,Abonament platformy chmurowej — marzec 2025,402-03,IT
+0006823116,2025-05-12,Abonament platformy chmurowej — maj 2025,402-03,IT
+0006823116,2025-07-11,Abonament platformy chmurowej — lipiec 2025,402-03,IT
+0006823116,2025-09-08,Abonament platformy chmurowej — wrzesień 2025,402-03,IT
+0006823116,2025-11-06,Abonament platformy chmurowej — listopad 2025,402-03,IT
+0006823116,2026-01-05,Abonament platformy chmurowej — styczeń 2026,402-03,IT
+0006823116,2026-03-05,Abonament platformy chmurowej — marzec 2026,402-03,IT
+0006823116,2026-05-02,Abonament platformy chmurowej — maj 2026,402-03,IT
+0006823116,2026-06-30,Abonament platformy chmurowej — czerwiec 2026,402-03,IT
+0006823116,2026-08-28,Abonament platformy chmurowej — sierpień 2026,402-03,IT
+0006823116,2026-10-27,Abonament platformy chmurowej — październik 2026,402-03,IT
+0002743047,2025-01-10,"Usługa serwisowa — administracja serwerami, styczeń 2025",402-09,IT
+0002743047,2025-02-03,"Usługa serwisowa — administracja serwerami, luty 2025",402-09,IT
+0002743047,2025-02-28,"Usługa serwisowa — administracja serwerami, luty 2025",402-09,IT
+0002743047,2025-03-24,"Usługa serwisowa — administracja serwerami, marzec 2025",402-09,IT
+0002743047,2025-04-17,"Usługa serwisowa — administracja serwerami, kwiecień 2025",402-09,IT
+0002743047,2025-05-11,"Usługa serwisowa — administracja serwerami, maj 2025",402-09,IT
+0002743047,2025-06-06,"Usługa serwisowa — administracja serwerami, czerwiec 2025",402-09,IT
+0002743047,2025-06-30,"Usługa serwisowa — administracja serwerami, czerwiec 2025",402-09,IT
+0002743047,2025-07-25,"Usługa serwisowa — administracja serwerami, lipiec 2025",402-09,IT
+0002743047,2025-08-18,"Usługa serwisowa — administracja serwerami, sierpień 2025",402-09,IT
+0002743047,2025-09-12,"Usługa serwisowa — administracja serwerami, wrzesień 2025",402-09,IT
+0002743047,2025-10-07,"Usługa serwisowa — administracja serwerami, październik 2025",402-09,IT
+0002743047,2025-10-31,"Usługa serwisowa — administracja serwerami, październik 2025",402-09,IT
+0002743047,2025-11-24,"Usługa serwisowa — administracja serwerami, listopad 2025",402-09,IT
+0002743047,2025-12-20,"Usługa serwisowa — administracja serwerami, grudzień 2025",402-09,IT
+0005821492,2025-01-15,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2025-02-18,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2025-03-23,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2025-04-27,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2025-05-31,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2025-07-04,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2025-08-07,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2025-09-10,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2025-10-15,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2025-11-19,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2025-12-22,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2026-01-25,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2026-03-01,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2026-04-05,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2026-05-08,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2026-06-12,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2026-07-17,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0005821492,2026-08-20,Materiały biurowe — papier i artykuły piśmiennicze dla działu SPRZEDAZ,401-02,SPRZEDAZ
+0005821492,2026-09-23,Materiały biurowe — papier i artykuły piśmiennicze dla działu ADMIN,401-02,ADMIN
+0005821492,2026-10-27,Materiały biurowe — papier i artykuły piśmiennicze dla działu HR,401-02,HR
+0002995406,2025-03-05,Przesyłki promocyjne — kampania marketingowa,402-04,MARKETING-2025
+0002995406,2025-04-03,Przesyłki promocyjne — kampania marketingowa,402-04,MARKETING-2025
+0002995406,2025-06-10,Przesyłki kurierskie do klientów — czerwiec 2025,402-04,SPRZEDAZ
+0002995406,2025-07-24,Przesyłki kurierskie do klientów — lipiec 2025,402-04,SPRZEDAZ
+0002995406,2025-09-09,Przesyłki kurierskie do klientów — wrzesień 2025,402-04,SPRZEDAZ
+0002995406,2025-10-25,Przesyłki kurierskie do klientów — październik 2025,402-04,SPRZEDAZ
+0002995406,2025-12-09,Przesyłki kurierskie do klientów — grudzień 2025,402-04,SPRZEDAZ
+0002995406,2026-01-25,Przesyłki kurierskie do klientów — styczeń 2026,402-04,SPRZEDAZ
+0002995406,2026-03-11,Przesyłki kurierskie do klientów — marzec 2026,402-04,SPRZEDAZ
+0002995406,2026-04-27,Przesyłki kurierskie do klientów — kwiecień 2026,402-04,SPRZEDAZ
+0002995406,2026-06-12,Przesyłki kurierskie do klientów — czerwiec 2026,402-04,SPRZEDAZ
+0002995406,2026-07-28,Przesyłki kurierskie do klientów — lipiec 2026,402-04,SPRZEDAZ
+0002995406,2026-09-12,Przesyłki kurierskie do klientów — wrzesień 2026,402-04,SPRZEDAZ
+0002995406,2026-10-27,Przesyłki kurierskie do klientów — październik 2026,402-04,SPRZEDAZ
+0008442789,2025-01-15,Szkolenie zewnętrzne „Komunikacja w zespole”,402-05,HR
+0008442789,2025-04-17,Szkolenie zewnętrzne „Zarządzanie czasem”,402-05,SPRZEDAZ
+0008442789,2025-07-20,Szkolenie zewnętrzne „Negocjacje handlowe”,402-05,HR
+0008442789,2025-10-20,Szkolenie zewnętrzne „Obsługa klienta”,402-05,SPRZEDAZ
+0008442789,2026-01-22,Szkolenie zewnętrzne „Komunikacja w zespole”,402-05,HR
+0008442789,2026-04-24,Szkolenie zewnętrzne „Zarządzanie czasem”,402-05,SPRZEDAZ
+0008442789,2026-07-27,Szkolenie zewnętrzne „Negocjacje handlowe”,402-05,HR
+0008442789,2026-10-27,Szkolenie zewnętrzne „Obsługa klienta”,402-05,SPRZEDAZ
+0004078720,2025-01-15,Wsparcie techniczne i serwis stacji roboczych — styczeń 2025,402-01,IT
+0004078720,2025-02-21,Wsparcie techniczne i serwis stacji roboczych — luty 2025,402-01,IT
+0004078720,2025-04-01,Wsparcie techniczne i serwis stacji roboczych — kwiecień 2025,402-01,IT
+0004078720,2025-05-09,Wsparcie techniczne i serwis stacji roboczych — maj 2025,402-01,IT
+0004078720,2025-06-17,Wsparcie techniczne i serwis stacji roboczych — czerwiec 2025,402-01,IT
+0004078720,2025-07-24,Wsparcie techniczne i serwis stacji roboczych — lipiec 2025,402-01,IT
+0004078720,2025-09-01,Wsparcie techniczne i serwis stacji roboczych — wrzesień 2025,402-01,IT
+0004078720,2025-10-10,Wsparcie techniczne i serwis stacji roboczych — październik 2025,402-01,IT
+0004078720,2025-11-17,Wsparcie techniczne i serwis stacji roboczych — listopad 2025,402-01,IT
+0004078720,2025-12-25,Wsparcie techniczne i serwis stacji roboczych — grudzień 2025,402-01,IT
+0004078720,2026-01-31,Wsparcie techniczne i serwis stacji roboczych — styczeń 2026,402-01,IT
+0004078720,2026-03-12,Wsparcie techniczne i serwis stacji roboczych — marzec 2026,402-01,IT
+0004078720,2026-04-19,Wsparcie techniczne i serwis stacji roboczych — kwiecień 2026,402-01,IT
+0004078720,2026-05-26,Wsparcie techniczne i serwis stacji roboczych — maj 2026,402-01,IT
+0004078720,2026-07-05,Wsparcie techniczne i serwis stacji roboczych — lipiec 2026,402-01,IT
+0004078720,2026-08-12,Wsparcie techniczne i serwis stacji roboczych — sierpień 2026,402-01,IT
+0004078720,2026-09-18,Wsparcie techniczne i serwis stacji roboczych — wrzesień 2026,402-01,IT
+0004078720,2026-10-28,Wsparcie techniczne i serwis stacji roboczych — październik 2026,402-01,IT
+0008018583,2024-02-01,"Transport krajowy — trasa Łódź–Kraków, kurs 1001",402-04,LOGISTYKA
+0008018583,2024-02-02,"Transport krajowy — trasa Łódź–Lublin, kurs 1005",402-04,LOGISTYKA
+0008018583,2024-02-05,"Transport krajowy — trasa Łódź–Lublin, kurs 1011",402-04,LOGISTYKA
+0008018583,2024-02-06,"Transport krajowy — trasa Łódź–Katowice, kurs 1015",402-04,LOGISTYKA
+0008018583,2024-02-08,"Transport krajowy — trasa Łódź–Warszawa, kurs 1020",402-04,LOGISTYKA
+0008018583,2024-02-10,"Transport krajowy — trasa Łódź–Poznań, kurs 1025",402-04,LOGISTYKA
+0008018583,2024-02-13,"Transport krajowy — trasa Łódź–Poznań, kurs 1031",402-04,LOGISTYKA
+0008018583,2024-02-14,"Transport krajowy — trasa Łódź–Kraków, kurs 1035",402-04,LOGISTYKA
+0008018583,2024-02-16,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1040",402-04,LOGISTYKA
+0008018583,2024-02-18,"Transport krajowy — trasa Łódź–Lublin, kurs 1045",402-04,LOGISTYKA
+0008018583,2024-02-21,"Transport krajowy — trasa Łódź–Lublin, kurs 1051",402-04,LOGISTYKA
+0008018583,2024-02-22,"Transport krajowy — trasa Łódź–Katowice, kurs 1055",402-04,LOGISTYKA
+0008018583,2024-02-25,"Transport krajowy — trasa Łódź–Katowice, kurs 1061",402-04,LOGISTYKA
+0008018583,2024-02-26,"Transport krajowy — trasa Łódź–Poznań, kurs 1065",402-04,LOGISTYKA
+0008018583,2024-02-29,"Transport krajowy — trasa Łódź–Poznań, kurs 1071",402-04,LOGISTYKA
+0008018583,2024-03-02,"Transport krajowy — trasa Łódź–Katowice, kurs 1047",402-04,LOGISTYKA
+0008018583,2024-03-03,"Transport krajowy — trasa Łódź–Poznań, kurs 1051",402-04,LOGISTYKA
+0008018583,2024-03-06,"Transport krajowy — trasa Łódź–Poznań, kurs 1057",402-04,LOGISTYKA
+0008018583,2024-03-08,"Transport krajowy — trasa Łódź–Wrocław, kurs 1062",402-04,LOGISTYKA
+0008018583,2024-03-10,"Transport krajowy — trasa Łódź–Kraków, kurs 1067",402-04,LOGISTYKA
+0008018583,2024-03-11,"Transport krajowy — trasa Łódź–Lublin, kurs 1071",402-04,LOGISTYKA
+0008018583,2024-03-14,"Transport krajowy — trasa Łódź–Lublin, kurs 1077",402-04,LOGISTYKA
+0008018583,2024-03-15,"Transport krajowy — trasa Łódź–Katowice, kurs 1081",402-04,LOGISTYKA
+0008018583,2024-03-17,"Transport krajowy — trasa Łódź–Warszawa, kurs 1086",402-04,LOGISTYKA
+0008018583,2024-03-20,"Transport krajowy — trasa Łódź–Warszawa, kurs 1092",402-04,LOGISTYKA
+0008018583,2024-03-22,"Transport krajowy — trasa Łódź–Poznań, kurs 1097",402-04,LOGISTYKA
+0008018583,2024-03-24,"Transport krajowy — trasa Łódź–Wrocław, kurs 1102",402-04,LOGISTYKA
+0008018583,2024-03-26,"Transport krajowy — trasa Łódź–Kraków, kurs 1107",402-04,LOGISTYKA
+0008018583,2024-03-27,"Transport krajowy — trasa Łódź–Lublin, kurs 1111",402-04,LOGISTYKA
+0008018583,2024-03-29,"Transport krajowy — trasa Łódź–Szczecin, kurs 1116",402-04,LOGISTYKA
+0008018583,2024-04-01,"Transport krajowy — trasa Łódź–Lublin, kurs 1091",402-04,LOGISTYKA
+0008018583,2024-04-02,"Transport krajowy — trasa Łódź–Katowice, kurs 1095",402-04,LOGISTYKA
+0008018583,2024-04-04,"Transport krajowy — trasa Łódź–Warszawa, kurs 1100",402-04,LOGISTYKA
+0008018583,2024-04-06,"Transport krajowy — trasa Łódź–Poznań, kurs 1105",402-04,LOGISTYKA
+0008018583,2024-04-08,"Transport krajowy — trasa Łódź–Wrocław, kurs 1110",402-04,LOGISTYKA
+0008018583,2024-04-10,"Transport krajowy — trasa Łódź–Kraków, kurs 1115",402-04,LOGISTYKA
+0008018583,2024-04-12,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1120",402-04,LOGISTYKA
+0008018583,2024-04-14,"Transport krajowy — trasa Łódź–Lublin, kurs 1125",402-04,LOGISTYKA
+0008018583,2024-04-16,"Transport krajowy — trasa Łódź–Szczecin, kurs 1130",402-04,LOGISTYKA
+0008018583,2024-04-18,"Transport krajowy — trasa Łódź–Katowice, kurs 1135",402-04,LOGISTYKA
+0008018583,2024-04-20,"Transport krajowy — trasa Łódź–Warszawa, kurs 1140",402-04,LOGISTYKA
+0008018583,2024-04-22,"Transport krajowy — trasa Łódź–Poznań, kurs 1145",402-04,LOGISTYKA
+0008018583,2024-04-25,"Transport krajowy — trasa Łódź–Poznań, kurs 1151",402-04,LOGISTYKA
+0008018583,2024-04-27,"Transport krajowy — trasa Łódź–Wrocław, kurs 1156",402-04,LOGISTYKA
+0008018583,2024-04-28,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1160",402-04,LOGISTYKA
+0008018583,2024-04-30,"Transport krajowy — trasa Łódź–Lublin, kurs 1165",402-04,LOGISTYKA
+0008018583,2024-05-02,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1140",402-04,LOGISTYKA
+0008018583,2024-05-05,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1146",402-04,LOGISTYKA
+0008018583,2024-05-06,"Transport krajowy — trasa Łódź–Szczecin, kurs 1150",402-04,LOGISTYKA
+0008018583,2024-05-08,"Transport krajowy — trasa Łódź–Katowice, kurs 1155",402-04,LOGISTYKA
+0008018583,2024-05-10,"Transport krajowy — trasa Łódź–Warszawa, kurs 1160",402-04,LOGISTYKA
+0008018583,2024-05-13,"Transport krajowy — trasa Łódź–Warszawa, kurs 1166",402-04,LOGISTYKA
+0008018583,2024-05-14,"Transport krajowy — trasa Łódź–Wrocław, kurs 1170",402-04,LOGISTYKA
+0008018583,2024-05-16,"Transport krajowy — trasa Łódź–Kraków, kurs 1175",402-04,LOGISTYKA
+0008018583,2024-05-18,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1180",402-04,LOGISTYKA
+0008018583,2024-05-20,"Transport krajowy — trasa Łódź–Lublin, kurs 1185",402-04,LOGISTYKA
+0008018583,2024-05-23,"Transport krajowy — trasa Łódź–Lublin, kurs 1191",402-04,LOGISTYKA
+0008018583,2024-05-24,"Transport krajowy — trasa Łódź–Katowice, kurs 1195",402-04,LOGISTYKA
+0008018583,2024-05-27,"Transport krajowy — trasa Łódź–Katowice, kurs 1201",402-04,LOGISTYKA
+0008018583,2024-05-28,"Transport krajowy — trasa Łódź–Poznań, kurs 1205",402-04,LOGISTYKA
+0008018583,2024-05-30,"Transport krajowy — trasa Łódź–Wrocław, kurs 1210",402-04,LOGISTYKA
+0008018583,2024-06-02,"Transport krajowy — trasa Łódź–Poznań, kurs 1185",402-04,LOGISTYKA
+0008018583,2024-06-04,"Transport krajowy — trasa Łódź–Wrocław, kurs 1190",402-04,LOGISTYKA
+0008018583,2024-06-05,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1194",402-04,LOGISTYKA
+0008018583,2024-06-07,"Transport krajowy — trasa Łódź–Lublin, kurs 1199",402-04,LOGISTYKA
+0008018583,2024-06-09,"Transport krajowy — trasa Łódź–Szczecin, kurs 1204",402-04,LOGISTYKA
+0008018583,2024-06-11,"Transport krajowy — trasa Łódź–Katowice, kurs 1209",402-04,LOGISTYKA
+0008018583,2024-06-14,"Transport krajowy — trasa Łódź–Katowice, kurs 1215",402-04,LOGISTYKA
+0008018583,2024-06-15,"Transport krajowy — trasa Łódź–Poznań, kurs 1219",402-04,LOGISTYKA
+0008018583,2024-06-17,"Transport krajowy — trasa Łódź–Wrocław, kurs 1224",402-04,LOGISTYKA
+0008018583,2024-06-19,"Transport krajowy — trasa Łódź–Kraków, kurs 1229",402-04,LOGISTYKA
+0008018583,2024-06-21,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1234",402-04,LOGISTYKA
+0008018583,2024-06-24,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1240",402-04,LOGISTYKA
+0008018583,2024-06-25,"Transport krajowy — trasa Łódź–Szczecin, kurs 1244",402-04,LOGISTYKA
+0008018583,2024-06-28,"Transport krajowy — trasa Łódź–Szczecin, kurs 1250",402-04,LOGISTYKA
+0008018583,2024-06-30,"Transport krajowy — trasa Łódź–Katowice, kurs 1255",402-04,LOGISTYKA
+0008018583,2024-07-02,"Transport krajowy — trasa Łódź–Szczecin, kurs 1230",402-04,LOGISTYKA
+0008018583,2024-07-04,"Transport krajowy — trasa Łódź–Katowice, kurs 1235",402-04,LOGISTYKA
+0008018583,2024-07-05,"Transport krajowy — trasa Łódź–Poznań, kurs 1239",402-04,LOGISTYKA
+0008018583,2024-07-07,"Transport krajowy — trasa Łódź–Wrocław, kurs 1244",402-04,LOGISTYKA
+0008018583,2024-07-10,"Transport krajowy — trasa Łódź–Wrocław, kurs 1250",402-04,LOGISTYKA
+0008018583,2024-07-11,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1254",402-04,LOGISTYKA
+0008018583,2024-07-14,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1260",402-04,LOGISTYKA
+0008018583,2024-07-16,"Transport krajowy — trasa Łódź–Lublin, kurs 1265",402-04,LOGISTYKA
+0008018583,2024-07-17,"Transport krajowy — trasa Łódź–Katowice, kurs 1269",402-04,LOGISTYKA
+0008018583,2024-07-20,"Transport krajowy — trasa Łódź–Katowice, kurs 1275",402-04,LOGISTYKA
+0008018583,2024-07-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 1280",402-04,LOGISTYKA
+0008018583,2024-07-23,"Transport krajowy — trasa Łódź–Wrocław, kurs 1284",402-04,LOGISTYKA
+0008018583,2024-07-26,"Transport krajowy — trasa Łódź–Wrocław, kurs 1290",402-04,LOGISTYKA
+0008018583,2024-07-28,"Transport krajowy — trasa Łódź–Kraków, kurs 1295",402-04,LOGISTYKA
+0008018583,2024-07-29,"Transport krajowy — trasa Łódź–Lublin, kurs 1299",402-04,LOGISTYKA
+0008018583,2024-08-01,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1274",402-04,LOGISTYKA
+0008018583,2024-08-02,"Transport krajowy — trasa Łódź–Szczecin, kurs 1278",402-04,LOGISTYKA
+0008018583,2024-08-05,"Transport krajowy — trasa Łódź–Szczecin, kurs 1284",402-04,LOGISTYKA
+0008018583,2024-08-07,"Transport krajowy — trasa Łódź–Katowice, kurs 1289",402-04,LOGISTYKA
+0008018583,2024-08-08,"Transport krajowy — trasa Łódź–Poznań, kurs 1293",402-04,LOGISTYKA
+0008018583,2024-08-11,"Transport krajowy — trasa Łódź–Poznań, kurs 1299",402-04,LOGISTYKA
+0008018583,2024-08-13,"Transport krajowy — trasa Łódź–Wrocław, kurs 1304",402-04,LOGISTYKA
+0008018583,2024-08-14,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1308",402-04,LOGISTYKA
+0008018583,2024-08-17,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1314",402-04,LOGISTYKA
+0008018583,2024-08-18,"Transport krajowy — trasa Łódź–Szczecin, kurs 1318",402-04,LOGISTYKA
+0008018583,2024-08-20,"Transport krajowy — trasa Łódź–Katowice, kurs 1323",402-04,LOGISTYKA
+0008018583,2024-08-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 1328",402-04,LOGISTYKA
+0008018583,2024-08-24,"Transport krajowy — trasa Łódź–Poznań, kurs 1333",402-04,LOGISTYKA
+0008018583,2024-08-26,"Transport krajowy — trasa Łódź–Wrocław, kurs 1338",402-04,LOGISTYKA
+0008018583,2024-08-28,"Transport krajowy — trasa Łódź–Kraków, kurs 1343",402-04,LOGISTYKA
+0008018583,2024-08-30,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1348",402-04,LOGISTYKA
+0008018583,2024-09-02,"Transport krajowy — trasa Łódź–Kraków, kurs 1323",402-04,LOGISTYKA
+0008018583,2024-09-04,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1328",402-04,LOGISTYKA
+0008018583,2024-09-06,"Transport krajowy — trasa Łódź–Lublin, kurs 1333",402-04,LOGISTYKA
+0008018583,2024-09-07,"Transport krajowy — trasa Łódź–Katowice, kurs 1337",402-04,LOGISTYKA
+0008018583,2024-09-09,"Transport krajowy — trasa Łódź–Warszawa, kurs 1342",402-04,LOGISTYKA
+0008018583,2024-09-11,"Transport krajowy — trasa Łódź–Poznań, kurs 1347",402-04,LOGISTYKA
+0008018583,2024-09-14,"Transport krajowy — trasa Łódź–Poznań, kurs 1353",402-04,LOGISTYKA
+0008018583,2024-09-16,"Transport krajowy — trasa Łódź–Wrocław, kurs 1358",402-04,LOGISTYKA
+0008018583,2024-09-17,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1362",402-04,LOGISTYKA
+0008018583,2024-09-19,"Transport krajowy — trasa Łódź–Lublin, kurs 1367",402-04,LOGISTYKA
+0008018583,2024-09-21,"Transport krajowy — trasa Łódź–Szczecin, kurs 1372",402-04,LOGISTYKA
+0008018583,2024-09-23,"Transport krajowy — trasa Łódź–Katowice, kurs 1377",402-04,LOGISTYKA
+0008018583,2024-09-26,"Transport krajowy — trasa Łódź–Katowice, kurs 1383",402-04,LOGISTYKA
+0008018583,2024-09-28,"Transport krajowy — trasa Łódź–Warszawa, kurs 1388",402-04,LOGISTYKA
+0008018583,2024-09-29,"Transport krajowy — trasa Łódź–Wrocław, kurs 1392",402-04,LOGISTYKA
+0008018583,2024-10-02,"Transport krajowy — trasa Łódź–Warszawa, kurs 1368",402-04,LOGISTYKA
+0008018583,2024-10-04,"Transport krajowy — trasa Łódź–Poznań, kurs 1373",402-04,LOGISTYKA
+0008018583,2024-10-06,"Transport krajowy — trasa Łódź–Wrocław, kurs 1378",402-04,LOGISTYKA
+0008018583,2024-10-07,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1382",402-04,LOGISTYKA
+0008018583,2024-10-10,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1388",402-04,LOGISTYKA
+0008018583,2024-10-11,"Transport krajowy — trasa Łódź–Szczecin, kurs 1392",402-04,LOGISTYKA
+0008018583,2024-10-14,"Transport krajowy — trasa Łódź–Szczecin, kurs 1398",402-04,LOGISTYKA
+0008018583,2024-10-15,"Transport krajowy — trasa Łódź–Warszawa, kurs 1402",402-04,LOGISTYKA
+0008018583,2024-10-17,"Transport krajowy — trasa Łódź–Poznań, kurs 1407",402-04,LOGISTYKA
+0008018583,2024-10-19,"Transport krajowy — trasa Łódź–Wrocław, kurs 1412",402-04,LOGISTYKA
+0008018583,2024-10-22,"Transport krajowy — trasa Łódź–Wrocław, kurs 1418",402-04,LOGISTYKA
+0008018583,2024-10-23,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1422",402-04,LOGISTYKA
+0008018583,2024-10-26,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1428",402-04,LOGISTYKA
+0008018583,2024-10-27,"Transport krajowy — trasa Łódź–Szczecin, kurs 1432",402-04,LOGISTYKA
+0008018583,2024-10-30,"Transport krajowy — trasa Łódź–Szczecin, kurs 1438",402-04,LOGISTYKA
+0008018583,2024-11-01,"Transport krajowy — trasa Łódź–Szczecin, kurs 1412",402-04,LOGISTYKA
+0008018583,2024-11-03,"Transport krajowy — trasa Łódź–Katowice, kurs 1417",402-04,LOGISTYKA
+0008018583,2024-11-05,"Transport krajowy — trasa Łódź–Warszawa, kurs 1422",402-04,LOGISTYKA
+0008018583,2024-11-06,"Transport krajowy — trasa Łódź–Wrocław, kurs 1426",402-04,LOGISTYKA
+0008018583,2024-11-09,"Transport krajowy — trasa Łódź–Wrocław, kurs 1432",402-04,LOGISTYKA
+0008018583,2024-11-10,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1436",402-04,LOGISTYKA
+0008018583,2024-11-12,"Transport krajowy — trasa Łódź–Lublin, kurs 1441",402-04,LOGISTYKA
+0008018583,2024-11-14,"Transport krajowy — trasa Łódź–Szczecin, kurs 1446",402-04,LOGISTYKA
+0008018583,2024-11-16,"Transport krajowy — trasa Łódź–Katowice, kurs 1451",402-04,LOGISTYKA
+0008018583,2024-11-19,"Transport krajowy — trasa Łódź–Katowice, kurs 1457",402-04,LOGISTYKA
+0008018583,2024-11-20,"Transport krajowy — trasa Łódź–Poznań, kurs 1461",402-04,LOGISTYKA
+0008018583,2024-11-23,"Transport krajowy — trasa Łódź–Poznań, kurs 1467",402-04,LOGISTYKA
+0008018583,2024-11-25,"Transport krajowy — trasa Łódź–Wrocław, kurs 1472",402-04,LOGISTYKA
+0008018583,2024-11-27,"Transport krajowy — trasa Łódź–Kraków, kurs 1477",402-04,LOGISTYKA
+0008018583,2024-11-29,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1482",402-04,LOGISTYKA
+0008018583,2024-12-01,"Transport krajowy — trasa Łódź–Kraków, kurs 1457",402-04,LOGISTYKA
+0008018583,2024-12-02,"Transport krajowy — trasa Łódź–Lublin, kurs 1461",402-04,LOGISTYKA
+0008018583,2024-12-04,"Transport krajowy — trasa Łódź–Szczecin, kurs 1466",402-04,LOGISTYKA
+0008018583,2024-12-06,"Transport krajowy — trasa Łódź–Katowice, kurs 1471",402-04,LOGISTYKA
+0008018583,2024-12-09,"Transport krajowy — trasa Łódź–Katowice, kurs 1477",402-04,LOGISTYKA
+0008018583,2024-12-11,"Transport krajowy — trasa Łódź–Warszawa, kurs 1482",402-04,LOGISTYKA
+0008018583,2024-12-12,"Transport krajowy — trasa Łódź–Wrocław, kurs 1486",402-04,LOGISTYKA
+0008018583,2024-12-14,"Transport krajowy — trasa Łódź–Kraków, kurs 1491",402-04,LOGISTYKA
+0008018583,2024-12-16,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1496",402-04,LOGISTYKA
+0008018583,2024-12-19,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1502",402-04,LOGISTYKA
+0008018583,2024-12-20,"Transport krajowy — trasa Łódź–Szczecin, kurs 1506",402-04,LOGISTYKA
+0008018583,2024-12-22,"Transport krajowy — trasa Łódź–Katowice, kurs 1511",402-04,LOGISTYKA
+0008018583,2024-12-24,"Transport krajowy — trasa Łódź–Warszawa, kurs 1516",402-04,LOGISTYKA
+0008018583,2024-12-26,"Transport krajowy — trasa Łódź–Poznań, kurs 1521",402-04,LOGISTYKA
+0008018583,2024-12-29,"Transport krajowy — trasa Łódź–Poznań, kurs 1527",402-04,LOGISTYKA
+0008018583,2024-12-30,"Transport krajowy — trasa Łódź–Kraków, kurs 1531",402-04,LOGISTYKA
+0008018583,2025-01-01,"Transport krajowy — trasa Łódź–Kraków, kurs 1505",402-04,LOGISTYKA
+0008018583,2025-01-04,"Transport krajowy — trasa Łódź–Kraków, kurs 1511",402-04,LOGISTYKA
+0008018583,2025-01-05,"Transport krajowy — trasa Łódź–Lublin, kurs 1515",402-04,LOGISTYKA
+0008018583,2025-01-08,"Transport krajowy — trasa Łódź–Lublin, kurs 1521",402-04,LOGISTYKA
+0008018583,2025-01-09,"Transport krajowy — trasa Łódź–Katowice, kurs 1525",402-04,LOGISTYKA
+0008018583,2025-01-11,"Transport krajowy — trasa Łódź–Warszawa, kurs 1530",402-04,LOGISTYKA
+0008018583,2025-01-13,"Transport krajowy — trasa Łódź–Poznań, kurs 1535",402-04,LOGISTYKA
+0008018583,2025-01-15,"Transport krajowy — trasa Łódź–Wrocław, kurs 1540",402-04,LOGISTYKA
+0008018583,2025-01-18,"Transport krajowy — trasa Łódź–Wrocław, kurs 1546",402-04,LOGISTYKA
+0008018583,2025-01-20,"Transport krajowy — trasa Łódź–Kraków, kurs 1551",402-04,LOGISTYKA
+0008018583,2025-01-21,"Transport krajowy — trasa Łódź–Lublin, kurs 1555",402-04,LOGISTYKA
+0008018583,2025-01-23,"Transport krajowy — trasa Łódź–Szczecin, kurs 1560",402-04,LOGISTYKA
+0008018583,2025-01-26,"Transport krajowy — trasa Łódź–Szczecin, kurs 1566",402-04,LOGISTYKA
+0008018583,2025-01-27,"Transport krajowy — trasa Łódź–Warszawa, kurs 1570",402-04,LOGISTYKA
+0008018583,2025-01-30,"Transport krajowy — trasa Łódź–Warszawa, kurs 1576",402-04,LOGISTYKA
+0008018583,2025-02-01,"Transport krajowy — trasa Łódź–Warszawa, kurs 1550",402-04,LOGISTYKA
+0008018583,2025-02-02,"Transport krajowy — trasa Łódź–Wrocław, kurs 1554",402-04,LOGISTYKA
+0008018583,2025-02-05,"Transport krajowy — trasa Łódź–Wrocław, kurs 1560",402-04,LOGISTYKA
+0008018583,2025-02-06,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1564",402-04,LOGISTYKA
+0008018583,2025-02-08,"Transport krajowy — trasa Łódź–Lublin, kurs 1569",402-04,LOGISTYKA
+0008018583,2025-02-10,"Transport krajowy — trasa Łódź–Szczecin, kurs 1574",402-04,LOGISTYKA
+0008018583,2025-02-12,"Transport krajowy — trasa Łódź–Katowice, kurs 1579",402-04,LOGISTYKA
+0008018583,2025-02-15,"Transport krajowy — trasa Łódź–Katowice, kurs 1585",402-04,LOGISTYKA
+0008018583,2025-02-16,"Transport krajowy — trasa Łódź–Poznań, kurs 1589",402-04,LOGISTYKA
+0008018583,2025-02-18,"Transport krajowy — trasa Łódź–Wrocław, kurs 1594",402-04,LOGISTYKA
+0008018583,2025-02-21,"Transport krajowy — trasa Łódź–Wrocław, kurs 1600",402-04,LOGISTYKA
+0008018583,2025-02-23,"Transport krajowy — trasa Łódź–Kraków, kurs 1605",402-04,LOGISTYKA
+0008018583,2025-02-25,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1610",402-04,LOGISTYKA
+0008018583,2025-02-26,"Transport krajowy — trasa Łódź–Szczecin, kurs 1614",402-04,LOGISTYKA
+0008018583,2025-02-28,"Transport krajowy — trasa Łódź–Katowice, kurs 1619",402-04,LOGISTYKA
+0008018583,2025-03-03,"Transport krajowy — trasa Łódź–Kraków, kurs 1597",402-04,LOGISTYKA
+0008018583,2025-03-04,"Transport krajowy — trasa Łódź–Lublin, kurs 1601",402-04,LOGISTYKA
+0008018583,2025-03-07,"Transport krajowy — trasa Łódź–Lublin, kurs 1607",402-04,LOGISTYKA
+0008018583,2025-03-09,"Transport krajowy — trasa Łódź–Szczecin, kurs 1612",402-04,LOGISTYKA
+0008018583,2025-03-10,"Transport krajowy — trasa Łódź–Warszawa, kurs 1616",402-04,LOGISTYKA
+0008018583,2025-03-12,"Transport krajowy — trasa Łódź–Poznań, kurs 1621",402-04,LOGISTYKA
+0008018583,2025-03-14,"Transport krajowy — trasa Łódź–Wrocław, kurs 1626",402-04,LOGISTYKA
+0008018583,2025-03-16,"Transport krajowy — trasa Łódź–Kraków, kurs 1631",402-04,LOGISTYKA
+0008018583,2025-03-18,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1636",402-04,LOGISTYKA
+0008018583,2025-03-21,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1642",402-04,LOGISTYKA
+0008018583,2025-03-22,"Transport krajowy — trasa Łódź–Szczecin, kurs 1646",402-04,LOGISTYKA
+0008018583,2025-03-25,"Transport krajowy — trasa Łódź–Szczecin, kurs 1652",402-04,LOGISTYKA
+0008018583,2025-03-27,"Transport krajowy — trasa Łódź–Katowice, kurs 1657",402-04,LOGISTYKA
+0008018583,2025-03-29,"Transport krajowy — trasa Łódź–Warszawa, kurs 1662",402-04,LOGISTYKA
+0008018583,2025-03-30,"Transport krajowy — trasa Łódź–Wrocław, kurs 1666",402-04,LOGISTYKA
+0008018583,2025-04-02,"Transport krajowy — trasa Łódź–Poznań, kurs 1641",402-04,LOGISTYKA
+0008018583,2025-04-03,"Transport krajowy — trasa Łódź–Kraków, kurs 1645",402-04,LOGISTYKA
+0008018583,2025-04-05,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1650",402-04,LOGISTYKA
+0008018583,2025-04-07,"Transport krajowy — trasa Łódź–Lublin, kurs 1655",402-04,LOGISTYKA
+0008018583,2025-04-10,"Transport krajowy — trasa Łódź–Lublin, kurs 1661",402-04,LOGISTYKA
+0008018583,2025-04-12,"Transport krajowy — trasa Łódź–Szczecin, kurs 1666",402-04,LOGISTYKA
+0008018583,2025-04-14,"Transport krajowy — trasa Łódź–Katowice, kurs 1671",402-04,LOGISTYKA
+0008018583,2025-04-16,"Transport krajowy — trasa Łódź–Warszawa, kurs 1676",402-04,LOGISTYKA
+0008018583,2025-04-17,"Transport krajowy — trasa Łódź–Wrocław, kurs 1680",402-04,LOGISTYKA
+0008018583,2025-04-19,"Transport krajowy — trasa Łódź–Kraków, kurs 1685",402-04,LOGISTYKA
+0008018583,2025-04-22,"Transport krajowy — trasa Łódź–Kraków, kurs 1691",402-04,LOGISTYKA
+0008018583,2025-04-24,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1696",402-04,LOGISTYKA
+0008018583,2025-04-25,"Transport krajowy — trasa Łódź–Szczecin, kurs 1700",402-04,LOGISTYKA
+0008018583,2025-04-27,"Transport krajowy — trasa Łódź–Katowice, kurs 1705",402-04,LOGISTYKA
+0008018583,2025-04-30,"Transport krajowy — trasa Łódź–Katowice, kurs 1711",402-04,LOGISTYKA
+0008018583,2025-05-02,"Transport krajowy — trasa Łódź–Szczecin, kurs 1686",402-04,LOGISTYKA
+0008018583,2025-05-04,"Transport krajowy — trasa Łódź–Katowice, kurs 1691",402-04,LOGISTYKA
+0008018583,2025-05-06,"Transport krajowy — trasa Łódź–Warszawa, kurs 1696",402-04,LOGISTYKA
+0008018583,2025-05-08,"Transport krajowy — trasa Łódź–Poznań, kurs 1701",402-04,LOGISTYKA
+0008018583,2025-05-09,"Transport krajowy — trasa Łódź–Kraków, kurs 1705",402-04,LOGISTYKA
+0008018583,2025-05-11,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1710",402-04,LOGISTYKA
+0008018583,2025-05-14,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1716",402-04,LOGISTYKA
+0008018583,2025-05-15,"Transport krajowy — trasa Łódź–Szczecin, kurs 1720",402-04,LOGISTYKA
+0008018583,2025-05-18,"Transport krajowy — trasa Łódź–Szczecin, kurs 1726",402-04,LOGISTYKA
+0008018583,2025-05-19,"Transport krajowy — trasa Łódź–Warszawa, kurs 1730",402-04,LOGISTYKA
+0008018583,2025-05-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 1736",402-04,LOGISTYKA
+0008018583,2025-05-23,"Transport krajowy — trasa Łódź–Wrocław, kurs 1740",402-04,LOGISTYKA
+0008018583,2025-05-26,"Transport krajowy — trasa Łódź–Wrocław, kurs 1746",402-04,LOGISTYKA
+0008018583,2025-05-28,"Transport krajowy — trasa Łódź–Kraków, kurs 1751",402-04,LOGISTYKA
+0008018583,2025-05-29,"Transport krajowy — trasa Łódź–Lublin, kurs 1755",402-04,LOGISTYKA
+0008018583,2025-05-31,"Transport krajowy — trasa Łódź–Szczecin, kurs 1760",402-04,LOGISTYKA
+0008018583,2025-06-03,"Transport krajowy — trasa Łódź–Lublin, kurs 1735",402-04,LOGISTYKA
+0008018583,2025-06-04,"Transport krajowy — trasa Łódź–Katowice, kurs 1739",402-04,LOGISTYKA
+0008018583,2025-06-07,"Transport krajowy — trasa Łódź–Katowice, kurs 1745",402-04,LOGISTYKA
+0008018583,2025-06-08,"Transport krajowy — trasa Łódź–Poznań, kurs 1749",402-04,LOGISTYKA
+0008018583,2025-06-10,"Transport krajowy — trasa Łódź–Wrocław, kurs 1754",402-04,LOGISTYKA
+0008018583,2025-06-12,"Transport krajowy — trasa Łódź–Kraków, kurs 1759",402-04,LOGISTYKA
+0008018583,2025-06-14,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1764",402-04,LOGISTYKA
+0008018583,2025-06-17,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1770",402-04,LOGISTYKA
+0008018583,2025-06-18,"Transport krajowy — trasa Łódź–Szczecin, kurs 1774",402-04,LOGISTYKA
+0008018583,2025-06-21,"Transport krajowy — trasa Łódź–Szczecin, kurs 1780",402-04,LOGISTYKA
+0008018583,2025-06-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 1784",402-04,LOGISTYKA
+0008018583,2025-06-24,"Transport krajowy — trasa Łódź–Poznań, kurs 1789",402-04,LOGISTYKA
+0008018583,2025-06-27,"Transport krajowy — trasa Łódź–Poznań, kurs 1795",402-04,LOGISTYKA
+0008018583,2025-06-29,"Transport krajowy — trasa Łódź–Wrocław, kurs 1800",402-04,LOGISTYKA
+0008018583,2025-06-30,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1804",402-04,LOGISTYKA
+0008018583,2025-07-02,"Transport krajowy — trasa Łódź–Kraków, kurs 1779",402-04,LOGISTYKA
+0008018583,2025-07-05,"Transport krajowy — trasa Łódź–Kraków, kurs 1785",402-04,LOGISTYKA
+0008018583,2025-07-07,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1790",402-04,LOGISTYKA
+0008018583,2025-07-08,"Transport krajowy — trasa Łódź–Szczecin, kurs 1794",402-04,LOGISTYKA
+0008018583,2025-07-10,"Transport krajowy — trasa Łódź–Katowice, kurs 1799",402-04,LOGISTYKA
+0008018583,2025-07-12,"Transport krajowy — trasa Łódź–Warszawa, kurs 1804",402-04,LOGISTYKA
+0008018583,2025-07-14,"Transport krajowy — trasa Łódź–Poznań, kurs 1809",402-04,LOGISTYKA
+0008018583,2025-07-17,"Transport krajowy — trasa Łódź–Poznań, kurs 1815",402-04,LOGISTYKA
+0008018583,2025-07-18,"Transport krajowy — trasa Łódź–Kraków, kurs 1819",402-04,LOGISTYKA
+0008018583,2025-07-21,"Transport krajowy — trasa Łódź–Kraków, kurs 1825",402-04,LOGISTYKA
+0008018583,2025-07-22,"Transport krajowy — trasa Łódź–Lublin, kurs 1829",402-04,LOGISTYKA
+0008018583,2025-07-24,"Transport krajowy — trasa Łódź–Szczecin, kurs 1834",402-04,LOGISTYKA
+0008018583,2025-07-26,"Transport krajowy — trasa Łódź–Katowice, kurs 1839",402-04,LOGISTYKA
+0008018583,2025-07-28,"Transport krajowy — trasa Łódź–Warszawa, kurs 1844",402-04,LOGISTYKA
+0008018583,2025-07-31,"Transport krajowy — trasa Łódź–Warszawa, kurs 1850",402-04,LOGISTYKA
+0008018583,2025-08-01,"Transport krajowy — trasa Łódź–Poznań, kurs 1823",402-04,LOGISTYKA
+0008018583,2025-08-04,"Transport krajowy — trasa Łódź–Poznań, kurs 1829",402-04,LOGISTYKA
+0008018583,2025-08-06,"Transport krajowy — trasa Łódź–Wrocław, kurs 1834",402-04,LOGISTYKA
+0008018583,2025-08-08,"Transport krajowy — trasa Łódź–Kraków, kurs 1839",402-04,LOGISTYKA
+0008018583,2025-08-10,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1844",402-04,LOGISTYKA
+0008018583,2025-08-12,"Transport krajowy — trasa Łódź–Lublin, kurs 1849",402-04,LOGISTYKA
+0008018583,2025-08-13,"Transport krajowy — trasa Łódź–Katowice, kurs 1853",402-04,LOGISTYKA
+0008018583,2025-08-15,"Transport krajowy — trasa Łódź–Warszawa, kurs 1858",402-04,LOGISTYKA
+0008018583,2025-08-17,"Transport krajowy — trasa Łódź–Poznań, kurs 1863",402-04,LOGISTYKA
+0008018583,2025-08-19,"Transport krajowy — trasa Łódź–Wrocław, kurs 1868",402-04,LOGISTYKA
+0008018583,2025-08-22,"Transport krajowy — trasa Łódź–Wrocław, kurs 1874",402-04,LOGISTYKA
+0008018583,2025-08-23,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1878",402-04,LOGISTYKA
+0008018583,2025-08-25,"Transport krajowy — trasa Łódź–Lublin, kurs 1883",402-04,LOGISTYKA
+0008018583,2025-08-27,"Transport krajowy — trasa Łódź–Szczecin, kurs 1888",402-04,LOGISTYKA
+0008018583,2025-08-30,"Transport krajowy — trasa Łódź–Szczecin, kurs 1894",402-04,LOGISTYKA
+0008018583,2025-09-01,"Transport krajowy — trasa Łódź–Szczecin, kurs 1868",402-04,LOGISTYKA
+0008018583,2025-09-02,"Transport krajowy — trasa Łódź–Warszawa, kurs 1872",402-04,LOGISTYKA
+0008018583,2025-09-05,"Transport krajowy — trasa Łódź–Warszawa, kurs 1878",402-04,LOGISTYKA
+0008018583,2025-09-06,"Transport krajowy — trasa Łódź–Wrocław, kurs 1882",402-04,LOGISTYKA
+0008018583,2025-09-08,"Transport krajowy — trasa Łódź–Kraków, kurs 1887",402-04,LOGISTYKA
+0008018583,2025-09-10,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1892",402-04,LOGISTYKA
+0008018583,2025-09-13,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1898",402-04,LOGISTYKA
+0008018583,2025-09-15,"Transport krajowy — trasa Łódź–Lublin, kurs 1903",402-04,LOGISTYKA
+0008018583,2025-09-16,"Transport krajowy — trasa Łódź–Katowice, kurs 1907",402-04,LOGISTYKA
+0008018583,2025-09-18,"Transport krajowy — trasa Łódź–Warszawa, kurs 1912",402-04,LOGISTYKA
+0008018583,2025-09-21,"Transport krajowy — trasa Łódź–Warszawa, kurs 1918",402-04,LOGISTYKA
+0008018583,2025-09-22,"Transport krajowy — trasa Łódź–Wrocław, kurs 1922",402-04,LOGISTYKA
+0008018583,2025-09-24,"Transport krajowy — trasa Łódź–Kraków, kurs 1927",402-04,LOGISTYKA
+0008018583,2025-09-26,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1932",402-04,LOGISTYKA
+0008018583,2025-09-29,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1938",402-04,LOGISTYKA
+0008018583,2025-09-30,"Transport krajowy — trasa Łódź–Szczecin, kurs 1942",402-04,LOGISTYKA
+0008018583,2025-10-02,"Transport krajowy — trasa Łódź–Lublin, kurs 1917",402-04,LOGISTYKA
+0008018583,2025-10-05,"Transport krajowy — trasa Łódź–Lublin, kurs 1923",402-04,LOGISTYKA
+0008018583,2025-10-06,"Transport krajowy — trasa Łódź–Katowice, kurs 1927",402-04,LOGISTYKA
+0008018583,2025-10-09,"Transport krajowy — trasa Łódź–Katowice, kurs 1933",402-04,LOGISTYKA
+0008018583,2025-10-10,"Transport krajowy — trasa Łódź–Poznań, kurs 1937",402-04,LOGISTYKA
+0008018583,2025-10-12,"Transport krajowy — trasa Łódź–Wrocław, kurs 1942",402-04,LOGISTYKA
+0008018583,2025-10-15,"Transport krajowy — trasa Łódź–Wrocław, kurs 1948",402-04,LOGISTYKA
+0008018583,2025-10-16,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1952",402-04,LOGISTYKA
+0008018583,2025-10-18,"Transport krajowy — trasa Łódź–Lublin, kurs 1957",402-04,LOGISTYKA
+0008018583,2025-10-21,"Transport krajowy — trasa Łódź–Lublin, kurs 1963",402-04,LOGISTYKA
+0008018583,2025-10-23,"Transport krajowy — trasa Łódź–Szczecin, kurs 1968",402-04,LOGISTYKA
+0008018583,2025-10-24,"Transport krajowy — trasa Łódź–Warszawa, kurs 1972",402-04,LOGISTYKA
+0008018583,2025-10-26,"Transport krajowy — trasa Łódź–Poznań, kurs 1977",402-04,LOGISTYKA
+0008018583,2025-10-29,"Transport krajowy — trasa Łódź–Poznań, kurs 1983",402-04,LOGISTYKA
+0008018583,2025-10-31,"Transport krajowy — trasa Łódź–Wrocław, kurs 1988",402-04,LOGISTYKA
+0008018583,2025-11-02,"Transport krajowy — trasa Łódź–Wrocław, kurs 1962",402-04,LOGISTYKA
+0008018583,2025-11-03,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1966",402-04,LOGISTYKA
+0008018583,2025-11-06,"Transport krajowy — trasa Łódź–Gdańsk, kurs 1972",402-04,LOGISTYKA
+0008018583,2025-11-07,"Transport krajowy — trasa Łódź–Szczecin, kurs 1976",402-04,LOGISTYKA
+0008018583,2025-11-09,"Transport krajowy — trasa Łódź–Katowice, kurs 1981",402-04,LOGISTYKA
+0008018583,2025-11-11,"Transport krajowy — trasa Łódź–Warszawa, kurs 1986",402-04,LOGISTYKA
+0008018583,2025-11-14,"Transport krajowy — trasa Łódź–Warszawa, kurs 1992",402-04,LOGISTYKA
+0008018583,2025-11-16,"Transport krajowy — trasa Łódź–Poznań, kurs 1997",402-04,LOGISTYKA
+0008018583,2025-11-18,"Transport krajowy — trasa Łódź–Wrocław, kurs 2002",402-04,LOGISTYKA
+0008018583,2025-11-19,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2006",402-04,LOGISTYKA
+0008018583,2025-11-21,"Transport krajowy — trasa Łódź–Lublin, kurs 2011",402-04,LOGISTYKA
+0008018583,2025-11-24,"Transport krajowy — trasa Łódź–Lublin, kurs 2017",402-04,LOGISTYKA
+0008018583,2025-11-26,"Transport krajowy — trasa Łódź–Szczecin, kurs 2022",402-04,LOGISTYKA
+0008018583,2025-11-27,"Transport krajowy — trasa Łódź–Warszawa, kurs 2026",402-04,LOGISTYKA
+0008018583,2025-11-29,"Transport krajowy — trasa Łódź–Poznań, kurs 2031",402-04,LOGISTYKA
+0008018583,2025-12-01,"Transport krajowy — trasa Łódź–Warszawa, kurs 2006",402-04,LOGISTYKA
+0008018583,2025-12-04,"Transport krajowy — trasa Łódź–Warszawa, kurs 2012",402-04,LOGISTYKA
+0008018583,2025-12-06,"Transport krajowy — trasa Łódź–Poznań, kurs 2017",402-04,LOGISTYKA
+0008018583,2025-12-08,"Transport krajowy — trasa Łódź–Wrocław, kurs 2022",402-04,LOGISTYKA
+0008018583,2025-12-10,"Transport krajowy — trasa Łódź–Kraków, kurs 2027",402-04,LOGISTYKA
+0008018583,2025-12-12,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2032",402-04,LOGISTYKA
+0008018583,2025-12-13,"Transport krajowy — trasa Łódź–Szczecin, kurs 2036",402-04,LOGISTYKA
+0008018583,2025-12-16,"Transport krajowy — trasa Łódź–Szczecin, kurs 2042",402-04,LOGISTYKA
+0008018583,2025-12-17,"Transport krajowy — trasa Łódź–Warszawa, kurs 2046",402-04,LOGISTYKA
+0008018583,2025-12-19,"Transport krajowy — trasa Łódź–Poznań, kurs 2051",402-04,LOGISTYKA
+0008018583,2025-12-22,"Transport krajowy — trasa Łódź–Poznań, kurs 2057",402-04,LOGISTYKA
+0008018583,2025-12-24,"Transport krajowy — trasa Łódź–Wrocław, kurs 2062",402-04,LOGISTYKA
+0008018583,2025-12-26,"Transport krajowy — trasa Łódź–Kraków, kurs 2067",402-04,LOGISTYKA
+0008018583,2025-12-27,"Transport krajowy — trasa Łódź–Lublin, kurs 2071",402-04,LOGISTYKA
+0008018583,2025-12-29,"Transport krajowy — trasa Łódź–Szczecin, kurs 2076",402-04,LOGISTYKA
+0008018583,2026-01-01,"Transport krajowy — trasa Łódź–Lublin, kurs 2051",402-04,LOGISTYKA
+0008018583,2026-01-02,"Transport krajowy — trasa Łódź–Katowice, kurs 2055",402-04,LOGISTYKA
+0008018583,2026-01-05,"Transport krajowy — trasa Łódź–Katowice, kurs 2061",402-04,LOGISTYKA
+0008018583,2026-01-06,"Transport krajowy — trasa Łódź–Poznań, kurs 2065",402-04,LOGISTYKA
+0008018583,2026-01-09,"Transport krajowy — trasa Łódź–Poznań, kurs 2071",402-04,LOGISTYKA
+0008018583,2026-01-10,"Transport krajowy — trasa Łódź–Kraków, kurs 2075",402-04,LOGISTYKA
+0008018583,2026-01-13,"Transport krajowy — trasa Łódź–Kraków, kurs 2081",402-04,LOGISTYKA
+0008018583,2026-01-14,"Transport krajowy — trasa Łódź–Lublin, kurs 2085",402-04,LOGISTYKA
+0008018583,2026-01-17,"Transport krajowy — trasa Łódź–Lublin, kurs 2091",402-04,LOGISTYKA
+0008018583,2026-01-19,"Transport krajowy — trasa Łódź–Szczecin, kurs 2096",402-04,LOGISTYKA
+0008018583,2026-01-20,"Transport krajowy — trasa Łódź–Warszawa, kurs 2100",402-04,LOGISTYKA
+0008018583,2026-01-23,"Transport krajowy — trasa Łódź–Warszawa, kurs 2106",402-04,LOGISTYKA
+0008018583,2026-01-24,"Transport krajowy — trasa Łódź–Wrocław, kurs 2110",402-04,LOGISTYKA
+0008018583,2026-01-26,"Transport krajowy — trasa Łódź–Kraków, kurs 2115",402-04,LOGISTYKA
+0008018583,2026-01-28,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2120",402-04,LOGISTYKA
+0008018583,2026-01-30,"Transport krajowy — trasa Łódź–Lublin, kurs 2125",402-04,LOGISTYKA
+0008018583,2026-02-02,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2100",402-04,LOGISTYKA
+0008018583,2026-02-04,"Transport krajowy — trasa Łódź–Lublin, kurs 2105",402-04,LOGISTYKA
+0008018583,2026-02-05,"Transport krajowy — trasa Łódź–Katowice, kurs 2109",402-04,LOGISTYKA
+0008018583,2026-02-08,"Transport krajowy — trasa Łódź–Katowice, kurs 2115",402-04,LOGISTYKA
+0008018583,2026-02-09,"Transport krajowy — trasa Łódź–Poznań, kurs 2119",402-04,LOGISTYKA
+0008018583,2026-02-12,"Transport krajowy — trasa Łódź–Poznań, kurs 2125",402-04,LOGISTYKA
+0008018583,2026-02-13,"Transport krajowy — trasa Łódź–Kraków, kurs 2129",402-04,LOGISTYKA
+0008018583,2026-02-16,"Transport krajowy — trasa Łódź–Kraków, kurs 2135",402-04,LOGISTYKA
+0008018583,2026-02-17,"Transport krajowy — trasa Łódź–Lublin, kurs 2139",402-04,LOGISTYKA
+0008018583,2026-02-19,"Transport krajowy — trasa Łódź–Szczecin, kurs 2144",402-04,LOGISTYKA
+0008018583,2026-02-21,"Transport krajowy — trasa Łódź–Katowice, kurs 2149",402-04,LOGISTYKA
+0008018583,2026-02-24,"Transport krajowy — trasa Łódź–Katowice, kurs 2155",402-04,LOGISTYKA
+0008018583,2026-02-26,"Transport krajowy — trasa Łódź–Warszawa, kurs 2160",402-04,LOGISTYKA
+0008018583,2026-02-27,"Transport krajowy — trasa Łódź–Wrocław, kurs 2164",402-04,LOGISTYKA
+0008018583,2026-03-01,"Transport krajowy — trasa Łódź–Katowice, kurs 2141",402-04,LOGISTYKA
+0008018583,2026-03-03,"Transport krajowy — trasa Łódź–Warszawa, kurs 2146",402-04,LOGISTYKA
+0008018583,2026-03-06,"Transport krajowy — trasa Łódź–Warszawa, kurs 2152",402-04,LOGISTYKA
+0008018583,2026-03-08,"Transport krajowy — trasa Łódź–Poznań, kurs 2157",402-04,LOGISTYKA
+0008018583,2026-03-10,"Transport krajowy — trasa Łódź–Wrocław, kurs 2162",402-04,LOGISTYKA
+0008018583,2026-03-12,"Transport krajowy — trasa Łódź–Kraków, kurs 2167",402-04,LOGISTYKA
+0008018583,2026-03-13,"Transport krajowy — trasa Łódź–Lublin, kurs 2171",402-04,LOGISTYKA
+0008018583,2026-03-16,"Transport krajowy — trasa Łódź–Lublin, kurs 2177",402-04,LOGISTYKA
+0008018583,2026-03-17,"Transport krajowy — trasa Łódź–Katowice, kurs 2181",402-04,LOGISTYKA
+0008018583,2026-03-19,"Transport krajowy — trasa Łódź–Warszawa, kurs 2186",402-04,LOGISTYKA
+0008018583,2026-03-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 2192",402-04,LOGISTYKA
+0008018583,2026-03-23,"Transport krajowy — trasa Łódź–Wrocław, kurs 2196",402-04,LOGISTYKA
+0008018583,2026-03-26,"Transport krajowy — trasa Łódź–Wrocław, kurs 2202",402-04,LOGISTYKA
+0008018583,2026-03-28,"Transport krajowy — trasa Łódź–Kraków, kurs 2207",402-04,LOGISTYKA
+0008018583,2026-03-29,"Transport krajowy — trasa Łódź–Lublin, kurs 2211",402-04,LOGISTYKA
+0008018583,2026-04-01,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2186",402-04,LOGISTYKA
+0008018583,2026-04-02,"Transport krajowy — trasa Łódź–Szczecin, kurs 2190",402-04,LOGISTYKA
+0008018583,2026-04-05,"Transport krajowy — trasa Łódź–Szczecin, kurs 2196",402-04,LOGISTYKA
+0008018583,2026-04-06,"Transport krajowy — trasa Łódź–Warszawa, kurs 2200",402-04,LOGISTYKA
+0008018583,2026-04-08,"Transport krajowy — trasa Łódź–Poznań, kurs 2205",402-04,LOGISTYKA
+0008018583,2026-04-11,"Transport krajowy — trasa Łódź–Poznań, kurs 2211",402-04,LOGISTYKA
+0008018583,2026-04-12,"Transport krajowy — trasa Łódź–Kraków, kurs 2215",402-04,LOGISTYKA
+0008018583,2026-04-15,"Transport krajowy — trasa Łódź–Kraków, kurs 2221",402-04,LOGISTYKA
+0008018583,2026-04-16,"Transport krajowy — trasa Łódź–Lublin, kurs 2225",402-04,LOGISTYKA
+0008018583,2026-04-19,"Transport krajowy — trasa Łódź–Lublin, kurs 2231",402-04,LOGISTYKA
+0008018583,2026-04-20,"Transport krajowy — trasa Łódź–Katowice, kurs 2235",402-04,LOGISTYKA
+0008018583,2026-04-22,"Transport krajowy — trasa Łódź–Warszawa, kurs 2240",402-04,LOGISTYKA
+0008018583,2026-04-25,"Transport krajowy — trasa Łódź–Warszawa, kurs 2246",402-04,LOGISTYKA
+0008018583,2026-04-26,"Transport krajowy — trasa Łódź–Wrocław, kurs 2250",402-04,LOGISTYKA
+0008018583,2026-04-28,"Transport krajowy — trasa Łódź–Kraków, kurs 2255",402-04,LOGISTYKA
+0008018583,2026-05-01,"Transport krajowy — trasa Łódź–Poznań, kurs 2231",402-04,LOGISTYKA
+0008018583,2026-05-02,"Transport krajowy — trasa Łódź–Kraków, kurs 2235",402-04,LOGISTYKA
+0008018583,2026-05-04,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2240",402-04,LOGISTYKA
+0008018583,2026-05-07,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2246",402-04,LOGISTYKA
+0008018583,2026-05-09,"Transport krajowy — trasa Łódź–Lublin, kurs 2251",402-04,LOGISTYKA
+0008018583,2026-05-10,"Transport krajowy — trasa Łódź–Katowice, kurs 2255",402-04,LOGISTYKA
+0008018583,2026-05-12,"Transport krajowy — trasa Łódź–Warszawa, kurs 2260",402-04,LOGISTYKA
+0008018583,2026-05-15,"Transport krajowy — trasa Łódź–Warszawa, kurs 2266",402-04,LOGISTYKA
+0008018583,2026-05-17,"Transport krajowy — trasa Łódź–Poznań, kurs 2271",402-04,LOGISTYKA
+0008018583,2026-05-18,"Transport krajowy — trasa Łódź–Kraków, kurs 2275",402-04,LOGISTYKA
+0008018583,2026-05-20,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2280",402-04,LOGISTYKA
+0008018583,2026-05-22,"Transport krajowy — trasa Łódź–Lublin, kurs 2285",402-04,LOGISTYKA
+0008018583,2026-05-24,"Transport krajowy — trasa Łódź–Szczecin, kurs 2290",402-04,LOGISTYKA
+0008018583,2026-05-27,"Transport krajowy — trasa Łódź–Szczecin, kurs 2296",402-04,LOGISTYKA
+0008018583,2026-05-28,"Transport krajowy — trasa Łódź–Warszawa, kurs 2300",402-04,LOGISTYKA
+0008018583,2026-05-31,"Transport krajowy — trasa Łódź–Warszawa, kurs 2306",402-04,LOGISTYKA
+0008018583,2026-06-02,"Transport krajowy — trasa Łódź–Warszawa, kurs 2280",402-04,LOGISTYKA
+0008018583,2026-06-03,"Transport krajowy — trasa Łódź–Wrocław, kurs 2284",402-04,LOGISTYKA
+0008018583,2026-06-05,"Transport krajowy — trasa Łódź–Kraków, kurs 2289",402-04,LOGISTYKA
+0008018583,2026-06-07,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2294",402-04,LOGISTYKA
+0008018583,2026-06-09,"Transport krajowy — trasa Łódź–Lublin, kurs 2299",402-04,LOGISTYKA
+0008018583,2026-06-12,"Transport krajowy — trasa Łódź–Lublin, kurs 2305",402-04,LOGISTYKA
+0008018583,2026-06-13,"Transport krajowy — trasa Łódź–Katowice, kurs 2309",402-04,LOGISTYKA
+0008018583,2026-06-16,"Transport krajowy — trasa Łódź–Katowice, kurs 2315",402-04,LOGISTYKA
+0008018583,2026-06-17,"Transport krajowy — trasa Łódź–Poznań, kurs 2319",402-04,LOGISTYKA
+0008018583,2026-06-19,"Transport krajowy — trasa Łódź–Wrocław, kurs 2324",402-04,LOGISTYKA
+0008018583,2026-06-21,"Transport krajowy — trasa Łódź–Kraków, kurs 2329",402-04,LOGISTYKA
+0008018583,2026-06-23,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2334",402-04,LOGISTYKA
+0008018583,2026-06-26,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2340",402-04,LOGISTYKA
+0008018583,2026-06-28,"Transport krajowy — trasa Łódź–Lublin, kurs 2345",402-04,LOGISTYKA
+0008018583,2026-06-30,"Transport krajowy — trasa Łódź–Szczecin, kurs 2350",402-04,LOGISTYKA
+0008018583,2026-07-02,"Transport krajowy — trasa Łódź–Lublin, kurs 2325",402-04,LOGISTYKA
+0008018583,2026-07-03,"Transport krajowy — trasa Łódź–Katowice, kurs 2329",402-04,LOGISTYKA
+0008018583,2026-07-05,"Transport krajowy — trasa Łódź–Warszawa, kurs 2334",402-04,LOGISTYKA
+0008018583,2026-07-07,"Transport krajowy — trasa Łódź–Poznań, kurs 2339",402-04,LOGISTYKA
+0008018583,2026-07-09,"Transport krajowy — trasa Łódź–Wrocław, kurs 2344",402-04,LOGISTYKA
+0008018583,2026-07-11,"Transport krajowy — trasa Łódź–Kraków, kurs 2349",402-04,LOGISTYKA
+0008018583,2026-07-13,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2354",402-04,LOGISTYKA
+0008018583,2026-07-15,"Transport krajowy — trasa Łódź–Lublin, kurs 2359",402-04,LOGISTYKA
+0008018583,2026-07-17,"Transport krajowy — trasa Łódź–Szczecin, kurs 2364",402-04,LOGISTYKA
+0008018583,2026-07-20,"Transport krajowy — trasa Łódź–Szczecin, kurs 2370",402-04,LOGISTYKA
+0008018583,2026-07-21,"Transport krajowy — trasa Łódź–Warszawa, kurs 2374",402-04,LOGISTYKA
+0008018583,2026-07-23,"Transport krajowy — trasa Łódź–Poznań, kurs 2379",402-04,LOGISTYKA
+0008018583,2026-07-25,"Transport krajowy — trasa Łódź–Wrocław, kurs 2384",402-04,LOGISTYKA
+0008018583,2026-07-27,"Transport krajowy — trasa Łódź–Kraków, kurs 2389",402-04,LOGISTYKA
+0008018583,2026-07-30,"Transport krajowy — trasa Łódź–Kraków, kurs 2395",402-04,LOGISTYKA
+0008018583,2026-08-01,"Transport krajowy — trasa Łódź–Kraków, kurs 2369",402-04,LOGISTYKA
+0008018583,2026-08-03,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2374",402-04,LOGISTYKA
+0008018583,2026-08-04,"Transport krajowy — trasa Łódź–Szczecin, kurs 2378",402-04,LOGISTYKA
+0008018583,2026-08-06,"Transport krajowy — trasa Łódź–Katowice, kurs 2383",402-04,LOGISTYKA
+0008018583,2026-08-08,"Transport krajowy — trasa Łódź–Warszawa, kurs 2388",402-04,LOGISTYKA
+0008018583,2026-08-11,"Transport krajowy — trasa Łódź–Warszawa, kurs 2394",402-04,LOGISTYKA
+0008018583,2026-08-12,"Transport krajowy — trasa Łódź–Wrocław, kurs 2398",402-04,LOGISTYKA
+0008018583,2026-08-15,"Transport krajowy — trasa Łódź–Wrocław, kurs 2404",402-04,LOGISTYKA
+0008018583,2026-08-17,"Transport krajowy — trasa Łódź–Kraków, kurs 2409",402-04,LOGISTYKA
+0008018583,2026-08-18,"Transport krajowy — trasa Łódź–Lublin, kurs 2413",402-04,LOGISTYKA
+0008018583,2026-08-21,"Transport krajowy — trasa Łódź–Lublin, kurs 2419",402-04,LOGISTYKA
+0008018583,2026-08-22,"Transport krajowy — trasa Łódź–Katowice, kurs 2423",402-04,LOGISTYKA
+0008018583,2026-08-24,"Transport krajowy — trasa Łódź–Warszawa, kurs 2428",402-04,LOGISTYKA
+0008018583,2026-08-26,"Transport krajowy — trasa Łódź–Poznań, kurs 2433",402-04,LOGISTYKA
+0008018583,2026-08-29,"Transport krajowy — trasa Łódź–Poznań, kurs 2439",402-04,LOGISTYKA
+0008018583,2026-08-30,"Transport krajowy — trasa Łódź–Kraków, kurs 2443",402-04,LOGISTYKA
+0008018583,2026-09-02,"Transport krajowy — trasa Łódź–Wrocław, kurs 2418",402-04,LOGISTYKA
+0008018583,2026-09-03,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2422",402-04,LOGISTYKA
+0008018583,2026-09-05,"Transport krajowy — trasa Łódź–Lublin, kurs 2427",402-04,LOGISTYKA
+0008018583,2026-09-07,"Transport krajowy — trasa Łódź–Szczecin, kurs 2432",402-04,LOGISTYKA
+0008018583,2026-09-10,"Transport krajowy — trasa Łódź–Szczecin, kurs 2438",402-04,LOGISTYKA
+0008018583,2026-09-11,"Transport krajowy — trasa Łódź–Warszawa, kurs 2442",402-04,LOGISTYKA
+0008018583,2026-09-14,"Transport krajowy — trasa Łódź–Warszawa, kurs 2448",402-04,LOGISTYKA
+0008018583,2026-09-16,"Transport krajowy — trasa Łódź–Poznań, kurs 2453",402-04,LOGISTYKA
+0008018583,2026-09-18,"Transport krajowy — trasa Łódź–Wrocław, kurs 2458",402-04,LOGISTYKA
+0008018583,2026-09-19,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2462",402-04,LOGISTYKA
+0008018583,2026-09-21,"Transport krajowy — trasa Łódź–Lublin, kurs 2467",402-04,LOGISTYKA
+0008018583,2026-09-23,"Transport krajowy — trasa Łódź–Szczecin, kurs 2472",402-04,LOGISTYKA
+0008018583,2026-09-25,"Transport krajowy — trasa Łódź–Katowice, kurs 2477",402-04,LOGISTYKA
+0008018583,2026-09-27,"Transport krajowy — trasa Łódź–Warszawa, kurs 2482",402-04,LOGISTYKA
+0008018583,2026-09-30,"Transport krajowy — trasa Łódź–Warszawa, kurs 2488",402-04,LOGISTYKA
+0008018583,2026-10-01,"Transport krajowy — trasa Łódź–Warszawa, kurs 2462",402-04,LOGISTYKA
+0008018583,2026-10-04,"Transport krajowy — trasa Łódź–Warszawa, kurs 2468",402-04,LOGISTYKA
+0008018583,2026-10-06,"Transport krajowy — trasa Łódź–Poznań, kurs 2473",402-04,LOGISTYKA
+0008018583,2026-10-07,"Transport krajowy — trasa Łódź–Kraków, kurs 2477",402-04,LOGISTYKA
+0008018583,2026-10-10,"Transport krajowy — trasa Łódź–Kraków, kurs 2483",402-04,LOGISTYKA
+0008018583,2026-10-12,"Transport krajowy — trasa Łódź–Gdańsk, kurs 2488",402-04,LOGISTYKA
+0008018583,2026-10-14,"Transport krajowy — trasa Łódź–Lublin, kurs 2493",402-04,LOGISTYKA
+0008018583,2026-10-15,"Transport krajowy — trasa Łódź–Katowice, kurs 2497",402-04,LOGISTYKA
+0008018583,2026-10-17,"Transport krajowy — trasa Łódź–Warszawa, kurs 2502",402-04,LOGISTYKA
+0008018583,2026-10-19,"Transport krajowy — trasa Łódź–Poznań, kurs 2507",402-04,LOGISTYKA
+0008018583,2026-10-21,"Transport krajowy — trasa Łódź–Wrocław, kurs 2512",402-04,LOGISTYKA
+0008018583,2026-10-23,"Transport krajowy — trasa Łódź–Kraków, kurs 2517",402-04,LOGISTYKA
+0008018583,2026-10-26,"Transport krajowy — trasa Łódź–Kraków, kurs 2523",402-04,LOGISTYKA

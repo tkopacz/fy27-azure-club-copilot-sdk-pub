@@ -1,0 +1,25 @@
+name: cart
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'services/cart/**'
+      - '.github/workflows/cart.yml'
+  pull_request:
+    paths:
+      - 'services/cart/**'
+      - '.github/workflows/cart.yml'
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/cart
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test --configuration Release

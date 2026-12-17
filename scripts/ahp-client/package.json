@@ -1,0 +1,11 @@
+{
+  "name": "ahp-client",
+  "version": "1.0.0",
+  "description": "Minimalny klient AHP konsultanta L2 do weryfikacji hosta AHP z przykładu 3 (bez VS Code).",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "blakejs": "^1.2.1",
+    "tweetnacl": "^1.0.3"
+  }
+}

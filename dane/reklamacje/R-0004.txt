@@ -1,0 +1,13 @@
+Od: Anna Testowa (Fabrikam sp. z o.o.) <biuro.fabrikam@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-18 07:55
+Temat: Zablokowany rachunek firmowy
+
+Dzień dobry,
+
+od 17 listopada rachunek firmowy spółki Fabrikam sp. z o.o. (NIP 0001234562) jest zablokowany i nie możemy wysłać przelewów z wynagrodzeniami. Numer rachunku: PL90 0000 0000 7377 1733 1734 5765.
+
+Proszę o pilne odblokowanie rachunku. Kontakt telefoniczny: +48 000 575 602.
+
+Anna Testowa
+Fabrikam sp. z o.o.

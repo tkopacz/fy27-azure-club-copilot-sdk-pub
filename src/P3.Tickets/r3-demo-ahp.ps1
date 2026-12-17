@@ -1,0 +1,1 @@
+Z:\A\tkopacz-fy27\fy27-azure-club-copilot-sdk\scripts\demo-p3.ps1

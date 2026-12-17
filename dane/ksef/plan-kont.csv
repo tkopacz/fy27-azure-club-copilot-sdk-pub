@@ -1,0 +1,14 @@
+konto,nazwa,aktywne,mpk_wymagane,nastepca,nieaktywne_od
+010-04,Środki trwałe — zespoły komputerowe,tak,nie,,
+401-02,Materiały biurowe,tak,tak,,
+401-03,Wyposażenie niskocenne,tak,tak,,
+402-01,Usługi IT,tak,tak,,
+402-03,Licencje i subskrypcje,tak,tak,,
+402-04,Usługi transportowe,tak,tak,,
+402-05,Szkolenia zewnętrzne,tak,tak,,
+402-06,Czynsze i opłaty eksploatacyjne najmu,tak,tak,,
+402-07,Energia elektryczna i media,tak,tak,,
+402-08,Leasing operacyjny,tak,tak,,
+402-09,Usługi pozostałe,nie,tak,402-01,2026-01-01
+402-10,Łączność i internet,tak,tak,,
+409-02,Pozostałe koszty rodzajowe,tak,tak,,

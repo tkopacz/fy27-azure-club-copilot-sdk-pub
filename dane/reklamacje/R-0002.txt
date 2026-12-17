@@ -1,0 +1,11 @@
+Od: Anna Testowa <anna.testowa@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-14 10:03
+Temat: Przelew nie dotarł do odbiorcy
+
+Dzień dobry,
+
+12 listopada zleciłam przelew na kwotę 3 800,00 zł z rachunku PL52 0000 0000 5281 1873 6148 2662. W bankowości internetowej przelew ma status „zrealizowany”, ale odbiorca twierdzi, że środków nie otrzymał. Proszę o sprawdzenie, gdzie są pieniądze.
+
+Pozdrawiam
+Anna Testowa

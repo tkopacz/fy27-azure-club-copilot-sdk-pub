@@ -1,0 +1,25 @@
+name: orders
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'services/orders/**'
+      - '.github/workflows/orders.yml'
+  pull_request:
+    paths:
+      - 'services/orders/**'
+      - '.github/workflows/orders.yml'
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/orders
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test --configuration Release

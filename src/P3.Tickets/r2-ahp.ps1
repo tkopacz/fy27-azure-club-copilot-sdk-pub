@@ -1,0 +1,1 @@
+dotnet bin\Debug\net10.0\P3.Tickets.dll --port 5002 --ahp

@@ -1,0 +1,59 @@
+@page "/"
+@model IndexModel
+@{
+    ViewData["Title"] = "Rozmowa z asystentem";
+}
+
+<section id="app" data-instances="@System.Text.Json.JsonSerializer.Serialize(Model.Instances)" data-logged-in="@(Model.CurrentCustomer?.Id)">
+    @if (Model.CurrentCustomer is null)
+    {
+        <div class="card">
+            <h1>Zaloguj się</h1>
+            <p>Wersja demonstracyjna: wybierz konto klienta (w produkcji logowanie przez Entra ID).</p>
+            <ul class="login-list">
+                @foreach (var customer in Model.Customers)
+                {
+                    <li><a href="/zaloguj?u=@customer.Id">@customer.FirstName @customer.LastName</a> <span class="muted">(@customer.Email)</span></li>
+                }
+            </ul>
+        </div>
+    }
+    else
+    {
+        <div class="layout">
+            <div class="card chat">
+                <div class="chat-header">
+                    <div>
+                        <h1>Rozmowa z asystentem</h1>
+                        <span class="muted">Zalogowano jako @Model.CurrentCustomer.FirstName @Model.CurrentCustomer.LastName · instancja <code id="instance"></code></span>
+                    </div>
+                    <div class="buttons">
+                        <button id="new-chat" type="button">Nowa rozmowa</button>
+                        <button id="escalate" type="button" disabled>Eskaluj do konsultanta</button>
+                        <button id="end-chat" type="button" disabled>Zakończ rozmowę</button>
+                    </div>
+                </div>
+                <div id="status" class="status" role="status"></div>
+                <div id="messages" class="messages" aria-live="polite"></div>
+                <div id="consents"></div>
+                <form id="message-form" autocomplete="off">
+                    <input id="message-input" type="text" placeholder="Napisz wiadomość, np. „Paczka z zamówienia 4711 przyszła uszkodzona”" maxlength="4000" disabled />
+                    <button id="send" type="submit" disabled>Wyślij</button>
+                </form>
+            </div>
+            <aside class="card sidebar">
+                <h2>Przebieg</h2>
+                <ul id="events" class="events"></ul>
+                <h2>Notatki konsultanta</h2>
+                <ul id="notes" class="notes"><li class="muted">Brak notatek.</li></ul>
+            </aside>
+        </div>
+    }
+</section>
+
+@section Scripts {
+    @if (Model.CurrentCustomer is not null)
+    {
+        <script src="~/js/chat.js"></script>
+    }
+}

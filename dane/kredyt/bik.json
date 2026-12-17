@@ -1,0 +1,14 @@
+{
+  "W-2026-0412": [
+    {
+      "instytucja": "Bank B",
+      "rodzaj": "karta_kredytowa",
+      "limit": 15000.00
+    },
+    {
+      "instytucja": "Bank C",
+      "rodzaj": "kredyt_ratalny",
+      "rata": 420.00
+    }
+  ]
+}

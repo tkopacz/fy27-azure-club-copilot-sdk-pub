@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-11-06T11:09:00Z</DataWytworzeniaFa>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>0000221988</NIP>
+      <Nazwa>Wingtip IT sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>0006265107</NIP>
+      <Nazwa>Contoso Sklep sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-11-06</P_1>
+    <P_2>FA/2026/11/0147</P_2>
+    <P_6>2026-11-06</P_6>
+    <P_13_1>54300.00</P_13_1>
+    <P_14_1>12489.00</P_14_1>
+    <P_15>66789.00</P_15>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Laptop 14" (i7, 32 GB) dla zespołu IT</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>3</P_8B>
+      <P_9A>12400.00</P_9A>
+      <P_11>37200.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <P_7>Subskrypcja oprogramowania do zarządzania projektami, 12 mies., 25 użytkowników</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>7500.00</P_9A>
+      <P_11>7500.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>3</NrWierszaFa>
+      <P_7>Szkolenie „Bezpieczeństwo chmury” dla zespołu IT, 2 dni, 6 osób</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>9600.00</P_9A>
+      <P_11>9600.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+  </Fa>
+</Faktura>

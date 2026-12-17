@@ -1,0 +1,3 @@
+﻿# cd Z:\A\tkopacz-fy27\fy27-azure-club-copilot-sdk\scripts\ahp-client
+node Z:\A\tkopacz-fy27\fy27-azure-club-copilot-sdk\scripts\ahp-client\ahp-client.mjs ws://localhost:7400 be3b8819cd5297eb2d02ce9049756109bf98501a40d87f0c 0bf9767002a176a00b593d406affefe56d70d755b8ca750e lista
+node Z:\A\tkopacz-fy27\fy27-azure-club-copilot-sdk\scripts\ahp-client\ahp-client.mjs ws://localhost:7400 be3b8819cd5297eb2d02ce9049756109bf98501a40d87f0c 0bf9767002a176a00b593d406affefe56d70d755b8ca750e utworz konsultant-l2-001 "Pomóż klientowi z zamówienia 4711 i dodaj notatkę."

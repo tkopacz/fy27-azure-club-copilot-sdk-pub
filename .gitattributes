@@ -1,0 +1,8 @@
+# Dane syntetyczne są porównywane bajt w bajt z wynikiem generatora,
+# więc w drzewie roboczym zawsze mają LF — niezależnie od core.autocrlf.
+dane/** text=auto eol=lf
+*.pdf binary
+
+# Pliki kopiowane do obrazów linuksowych (skrypty, konfiguracja squida) — też zawsze LF.
+*.sh text eol=lf
+infra/p4/proxy/** text eol=lf

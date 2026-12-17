@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\P1.Credit\P1.Credit.csproj" />
+  </ItemGroup>
+</Project>

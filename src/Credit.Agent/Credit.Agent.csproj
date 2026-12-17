@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Shared\Shared.csproj" />
+    <ProjectReference Include="..\Credit.Domain\Credit.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Prompty i skill wersjonowane razem z kodem; w kodzie wyłącznie wczytywanie. -->
+    <Content Include="prompts\**\*.md" CopyToOutputDirectory="PreserveNewest" LinkBase="prompts" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Credit.Agent.Tests" />
+  </ItemGroup>
+</Project>

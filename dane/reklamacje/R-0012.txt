@@ -1,0 +1,12 @@
+Od: Anna Testowa (Fabrikam sp. z o.o.) <biuro.fabrikam@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-30 14:48
+Temat: Prowizje za przelewy zagraniczne wyższe niż w taryfie
+
+Dzień dobry,
+
+spółka Fabrikam sp. z o.o. (NIP 000-123-45-62) płaci za każdy przelew SEPA 25,00 zł, choć w taryfie dla firm jest 15,00 zł. Dotyczy to wszystkich przelewów z listopada z rachunku PL90 0000 0000 7377 1733 1734 5765.
+
+Prosimy o korektę prowizji.
+
+Anna Testowa

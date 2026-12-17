@@ -1,0 +1,9 @@
+{
+  "limitDtiProc": 40,
+  "limitLtvProc": 80,
+  "limitDecyzyjnyAnalityka": 300000,
+  "udzialDochoduDzialalnosci": 0.70,
+  "udzialDzialalnosciKrotszejNizMinimum": 0.50,
+  "minMiesiecyDzialalnosci": 12,
+  "procentLimituKarty": 0.03
+}

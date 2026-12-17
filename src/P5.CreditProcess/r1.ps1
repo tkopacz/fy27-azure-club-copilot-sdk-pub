@@ -1,0 +1,1 @@
+﻿podman run -d --name dtsemulator -p 8080:8080 -p 8082:8082 mcr.microsoft.com/dts/dts-emulator:latest

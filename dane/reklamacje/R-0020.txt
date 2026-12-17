@@ -1,0 +1,13 @@
+Od: Anna Testowa (Fabrikam sp. z o.o.) <biuro.fabrikam@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-12-10 12:30
+Temat: Prośba o harmonogram kredytu obrotowego
+
+Dzień dobry,
+
+prosimy o przesłanie aktualnego harmonogramu spłaty kredytu obrotowego dla spółki Fabrikam sp. z o.o. (NIP 0001234562). Raty spłacamy z rachunku PL90000000007377173317345765; ostatnio pojawiły się wątpliwości co do ich wysokości.
+
+Kontakt: +48 000 575 602.
+
+Anna Testowa
+Fabrikam sp. z o.o.

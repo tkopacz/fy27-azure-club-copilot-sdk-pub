@@ -1,0 +1,12 @@
+Od: Jan Przykładowy <jan.przykladowy@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-23 15:47
+Temat: Przelew na błędny rachunek
+
+Dzień dobry,
+
+22 listopada przez pomyłkę wykonałem przelew na kwotę 12 500,00 zł na niewłaściwy numer rachunku (przestawiłem dwie cyfry). Przelew poszedł z mojego rachunku PL94 0000 0000 1234 5678 9012 3456.
+
+Proszę o pilne wszczęcie procedury zwrotu środków od odbiorcy. Moje dane: PESEL 50412300014, telefon +48 000 314 554.
+
+Jan Przykładowy

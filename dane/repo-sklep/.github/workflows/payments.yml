@@ -1,0 +1,25 @@
+name: payments
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'services/payments/**'
+      - '.github/workflows/payments.yml'
+  pull_request:
+    paths:
+      - 'services/payments/**'
+      - '.github/workflows/payments.yml'
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/payments
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test --configuration Release

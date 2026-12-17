@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\P3.Tickets\P3.Tickets i AHP.csproj" />
+    <ProjectReference Include="..\..\dane\Generator\Generator.csproj" />
+  </ItemGroup>
+</Project>

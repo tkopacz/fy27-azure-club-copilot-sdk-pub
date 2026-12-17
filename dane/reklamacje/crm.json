@@ -1,0 +1,34 @@
+{
+  "opis": "CRM testowy (dane fikcyjne według sekcji 2.6): klienci wyszukiwani po PESEL.",
+  "klienci": [
+    {
+      "pesel": "50412300014",
+      "klientId": "K-1001",
+      "produkty": [
+        "Konto osobiste Contoso Plus",
+        "Karta debetowa Visa",
+        "Kredyt gotówkowy 30 000 zł"
+      ],
+      "notatka": "Weryfikacja telefoniczna 2026-09-14: klient potwierdził tożsamość (PESEL 50412300014), wycofał zgodę marketingową. Preferuje kontakt telefoniczny."
+    },
+    {
+      "pesel": "87470400251",
+      "klientId": "K-1002",
+      "produkty": [
+        "Konto osobiste Contoso Plus",
+        "Karta kredytowa Mastercard Gold",
+        "Kredyt hipoteczny 420 000 zł"
+      ],
+      "notatka": "Klientka od 2019 roku. Druga transza kredytu hipotecznego oczekuje na komplet dokumentów od dewelopera."
+    },
+    {
+      "pesel": "61520304263",
+      "klientId": "K-1003",
+      "produkty": [
+        "Konto osobiste Contoso Start",
+        "Kredyt gotówkowy 18 000 zł"
+      ],
+      "notatka": "Promocja „Konto bez opłat” aktywna do 2027-01-31. Kontakt wyłącznie przez bankowość internetową."
+    }
+  ]
+}

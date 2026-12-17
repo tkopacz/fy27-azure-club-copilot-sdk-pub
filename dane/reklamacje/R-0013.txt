@@ -1,0 +1,10 @@
+Od: Piotr Próbny <piotr.probny@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-12-01 09:15
+Temat: Bardzo długie oczekiwanie na infolinii
+
+Szanowni Państwo,
+
+w poniedziałek czekałem na połączenie z konsultantem 48 minut, a potem rozmowa została przerwana. Proszę o kontakt w sprawie limitu karty pod numerem +48 000 768 047.
+
+Piotr Próbny

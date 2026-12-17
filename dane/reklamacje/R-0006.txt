@@ -1,0 +1,10 @@
+Od: Anna Testowa <anna.testowa@example.com>
+Do: Contoso Bank S.A., Dział Reklamacji
+Data: 2026-11-20 09:30
+Temat: Nie dostarczono karty kredytowej
+
+Dzień dobry,
+
+karta kredytowa miała dotrzeć kurierem do 10 listopada. Kurier nie pojawił się ani razu, a infolinia nie umiała podać nowego terminu. Proszę o ponowną wysyłkę albo odbiór w oddziale. Telefon: +48 000 178 220.
+
+Anna Testowa

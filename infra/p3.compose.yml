@@ -1,0 +1,10 @@
+# Przykład 3: Azurite (Blob) jako sessionFs dla instancji aplikacji.
+# Uruchomienie: docker compose -f infra/p3.compose.yml up -d   (albo: podman compose -f infra/p3.compose.yml up -d)
+# Połączenie: UseDevelopmentStorage=true (konto devstoreaccount1, klucz deweloperski — publicznie znany, tylko lokalnie).
+services:
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    container_name: azurite-p3
+    command: azurite-blob --blobHost 0.0.0.0 --blobPort 10000 --skipApiVersionCheck --loose
+    ports:
+      - "10000:10000"

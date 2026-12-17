@@ -1,0 +1,49 @@
+{
+  "id": "W-2026-0412",
+  "bank": "Contoso Bank S.A.",
+  "klient": "Jan Przykładowy",
+  "cel": "zakup mieszkania",
+  "kwota": 420000.00,
+  "okresMies": 300,
+  "oprocentowanie": 7.2,
+  "rodzajOprocentowania": "stałe",
+  "dataWniosku": "2026-09-14",
+  "wnioskodawca": {
+    "imie": "Jan",
+    "nazwisko": "Przykładowy",
+    "pesel": "51420963352",
+    "telefon": "+48 000 481 245"
+  },
+  "dokumenty": [
+    {
+      "id": "D1",
+      "plik": "zaswiadczenie-o-zarobkach.pdf",
+      "nazwa": "Zaświadczenie o zarobkach",
+      "liczbaStron": 2
+    },
+    {
+      "id": "D2",
+      "plik": "wyciag-bank-a-2026-09-11.pdf",
+      "nazwa": "Wyciąg z rachunku osobistego w Banku A (stan na 2026-09-11)",
+      "liczbaStron": 4
+    },
+    {
+      "id": "D3",
+      "plik": "ceidg-wpis.pdf",
+      "nazwa": "Wpis do CEIDG",
+      "liczbaStron": 1
+    },
+    {
+      "id": "D4",
+      "plik": "umowa-karty-bank-a.pdf",
+      "nazwa": "Umowa o kartę kredytową w Banku A",
+      "liczbaStron": 2
+    },
+    {
+      "id": "D5",
+      "plik": "operat-szacunkowy.pdf",
+      "nazwa": "Operat szacunkowy lokalu mieszkalnego",
+      "liczbaStron": 3
+    }
+  ]
+}

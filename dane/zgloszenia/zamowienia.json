@@ -1,0 +1,32 @@
+[
+  {
+    "id": 4711,
+    "klientId": "anna",
+    "opis": "Słuchawki bezprzewodowe Contoso Sound X2",
+    "status": "dostarczone",
+    "dataZamowienia": "2026-12-01",
+    "dataDostawy": "2026-12-05",
+    "kwota": 349.00,
+    "kurier": "Northwind Logistyka",
+    "uwagi": "Klientka zgłasza uszkodzone opakowanie i pęknięty pałąk."
+  },
+  {
+    "id": 4712,
+    "klientId": "anna",
+    "opis": "Ładowarka sieciowa USB-C 65 W",
+    "status": "w_drodze",
+    "dataZamowienia": "2026-12-09",
+    "kwota": 119.90,
+    "kurier": "Northwind Logistyka"
+  },
+  {
+    "id": 5120,
+    "klientId": "piotr",
+    "opis": "Klawiatura mechaniczna Contoso Keys K1",
+    "status": "dostarczone",
+    "dataZamowienia": "2026-11-28",
+    "dataDostawy": "2026-12-02",
+    "kwota": 289.00,
+    "kurier": "Tailspin Kurier"
+  }
+]

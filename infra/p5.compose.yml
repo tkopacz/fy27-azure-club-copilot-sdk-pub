@@ -1,0 +1,10 @@
+# Przykład 5: emulator Durable Task Scheduler (workflow trwały) + dashboard.
+# Uruchomienie: docker compose -f infra/p5.compose.yml up -d   (albo: podman compose -f infra/p5.compose.yml up -d)
+# Połączenie: Endpoint=http://localhost:8080;TaskHub=default;Authentication=None   Dashboard: http://localhost:8082
+services:
+  dts-emulator:
+    image: mcr.microsoft.com/dts/dts-emulator:latest
+    container_name: dts-emulator
+    ports:
+      - "8080:8080"
+      - "8082:8082"

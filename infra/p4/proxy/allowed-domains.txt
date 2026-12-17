@@ -1,0 +1,11 @@
+# Allow-lista domen dla workerów (jedna domena na linię; kropka na początku obejmuje poddomeny).
+# Pakiety NuGet wyłącznie przez obowiązkowe proxy pakietów (jak na hoście), bez api.nuget.org:
+# indeks feedu -> Azure Artifacts -> blob z paczką (spójność z PackageSource.cs pilnuje test).
+packagefeedproxy.microsoft.io
+.pkgs.visualstudio.com
+.vsblob.vsassets.io
+api.github.com
+github.com
+.githubcopilot.com
+.githubusercontent.com
+default.exp-tas.com

@@ -1,0 +1,1 @@
+Z:\A\tkopacz-fy27\fy27-azure-club-copilot-sdk\scripts\list-blobs.ps1

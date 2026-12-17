@@ -1,0 +1,118 @@
+[
+  {
+    "id": "KB-01",
+    "tytul": "Zwrot uszkodzonej przesyłki",
+    "tresc": "Jeśli przesyłka dotarła uszkodzona, klient może zwrócić towar bez podawania innej przyczyny. Wystarczy zgłosić szkodę w ciągu 14 dni od dostawy, najlepiej ze zdjęciem opakowania. Po zarejestrowaniu zwrotu klient otrzymuje numer RMA i bezpłatną etykietę kurierską; środki wracają po przyjęciu towaru w magazynie.",
+    "slowaKluczowe": [
+      "zwrot",
+      "uszkodzona",
+      "przesyłka",
+      "szkoda",
+      "opakowanie",
+      "RMA"
+    ]
+  },
+  {
+    "id": "KB-02",
+    "tytul": "Zwrot towaru w ciągu 30 dni",
+    "tresc": "Konsument może zwrócić nieużywany towar w ciągu 30 dni od dostawy. Towar powinien być kompletny, w oryginalnym opakowaniu. Zwrot rejestruje się w koncie klienta lub przez obsługę; koszt odesłania pokrywa Contoso Sklep.",
+    "slowaKluczowe": [
+      "zwrot",
+      "30 dni",
+      "odesłanie",
+      "konsument"
+    ]
+  },
+  {
+    "id": "KB-03",
+    "tytul": "Reklamacja towaru wadliwego",
+    "tresc": "Reklamację można złożyć w ciągu 24 miesięcy od zakupu. Do zgłoszenia dołączamy opis wady oraz numer zamówienia. Odpowiedź na reklamację wysyłamy w ciągu 14 dni; wadliwy towar naprawiamy, wymieniamy albo zwracamy pieniądze.",
+    "slowaKluczowe": [
+      "reklamacja",
+      "wada",
+      "naprawa",
+      "gwarancja",
+      "24 miesiące"
+    ]
+  },
+  {
+    "id": "KB-04",
+    "tytul": "Terminy dostaw",
+    "tresc": "Zamówienia opłacone do godziny 14:00 wysyłamy tego samego dnia roboczego. Dostawa kurierem trwa zwykle 1–3 dni robocze, dostawa do punktu odbioru 2–4 dni robocze. W okresie przedświątecznym terminy mogą się wydłużyć o jeden dzień.",
+    "slowaKluczowe": [
+      "dostawa",
+      "termin",
+      "wysyłka",
+      "kurier",
+      "dni robocze"
+    ]
+  },
+  {
+    "id": "KB-05",
+    "tytul": "Śledzenie przesyłki",
+    "tresc": "Numer przesyłki jest dostępny w szczegółach zamówienia po nadaniu paczki. Status przesyłki można sprawdzić na stronie kuriera; jeśli przesyłka nie rusza się dłużej niż 3 dni robocze, obsługa uruchamia poszukiwanie u przewoźnika.",
+    "slowaKluczowe": [
+      "śledzenie",
+      "przesyłka",
+      "status",
+      "kurier",
+      "numer przesyłki"
+    ]
+  },
+  {
+    "id": "KB-06",
+    "tytul": "Termin zwrotu pieniędzy",
+    "tresc": "Pieniądze zwracamy tą samą metodą, którą klient zapłacił, w ciągu 14 dni od przyjęcia zwróconego towaru do magazynu. Przy płatności kartą zwrot księguje się zwykle w 3–5 dni roboczych, przy przelewie – w 1–2 dni robocze.",
+    "slowaKluczowe": [
+      "zwrot pieniędzy",
+      "płatność",
+      "termin",
+      "księgowanie",
+      "karta"
+    ]
+  },
+  {
+    "id": "KB-07",
+    "tytul": "Wymiana towaru na inny egzemplarz",
+    "tresc": "Zamiast zwrotu pieniędzy klient może poprosić o wymianę na ten sam model albo na produkt o tej samej wartości. Wymiana jest możliwa po przyjęciu zwrotu; nowy egzemplarz wysyłamy po zarejestrowaniu zwrotu w systemie.",
+    "slowaKluczowe": [
+      "wymiana",
+      "egzemplarz",
+      "model",
+      "zwrot"
+    ]
+  },
+  {
+    "id": "KB-08",
+    "tytul": "Gwarancja producenta",
+    "tresc": "Większość elektroniki w Contoso Sklep ma 24 miesiące gwarancji producenta. Gwarancja nie wyłącza uprawnień z tytułu rękojmi. Serwis gwarancyjny przyjmuje urządzenia po okazaniu numeru zamówienia lub faktury.",
+    "slowaKluczowe": [
+      "gwarancja",
+      "serwis",
+      "producent",
+      "rękojmia"
+    ]
+  },
+  {
+    "id": "KB-09",
+    "tytul": "Odbiór w punkcie odbioru",
+    "tresc": "Paczkę z punktu odbioru można odebrać przez 7 dni od awizo. Do odbioru potrzebny jest kod z wiadomości i dokument tożsamości. Po upływie terminu paczka wraca do magazynu, a zamówienie jest zwracane z kosztem wysyłki.",
+    "slowaKluczowe": [
+      "punkt odbioru",
+      "awizo",
+      "odbiór",
+      "paczka"
+    ]
+  },
+  {
+    "id": "KB-10",
+    "tytul": "Faktury i korekty",
+    "tresc": "Fakturę wystawiamy na życzenie klienta w ciągu 7 dni od zakupu, a po zarejestrowaniu zwrotu wystawiamy fakturę korygującą. Dokumenty są dostępne w koncie klienta w formacie PDF.",
+    "slowaKluczowe": [
+      "faktura",
+      "korekta",
+      "dokument",
+      "zwrot"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "anna",
+    "imie": "Anna",
+    "nazwisko": "Testowa",
+    "email": "anna.testowa@example.com",
+    "telefon": "+48 000 255 089",
+    "tenant": "contoso"
+  },
+  {
+    "id": "piotr",
+    "imie": "Piotr",
+    "nazwisko": "Próbny",
+    "email": "piotr.probny@example.com",
+    "telefon": "+48 000 706 824",
+    "tenant": "contoso"
+  }
+]

@@ -1,0 +1,12 @@
+DejaVu Sans 2.37 — czcionka osadzana w syntetycznych dokumentach PDF przykładu 1 (dane/kredyt).
+
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+Copyright (c) 2006 by Tavmjong Bah. All Rights Reserved.
+DejaVu changes are in public domain.
+
+Czcionka jest wolna (Bitstream Vera Fonts license): wolno ją kopiować, osadzać w dokumentach i rozpowszechniać,
+także razem z oprogramowaniem; nie wolno sprzedawać jej samodzielnie ani używać nazw „Bitstream” i „Vera” dla zmodyfikowanych wersji.
+Pełny tekst licencji: https://dejavu-fonts.github.io/License.html
+
+Plik DejaVuSans.ttf jest kopią niezmodyfikowaną. Generator (CreditPdf.cs) osadza podzbiór glifów w każdym PDF-ie,
+dzięki czemu polskie znaki wyświetlają się poprawnie i są wyszukiwalne (warstwa tekstowa ToUnicode) niezależnie od czcionek systemu.

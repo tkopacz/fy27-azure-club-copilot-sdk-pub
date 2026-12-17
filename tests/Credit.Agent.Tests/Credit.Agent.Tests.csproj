@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Credit.Agent\Credit.Agent.csproj" />
+    <!-- Testy zestawu danych: generator uruchamiany bezpośrednio na katalogu roboczym w out/. -->
+    <ProjectReference Include="..\..\dane\Generator\Generator.csproj" />
+  </ItemGroup>
+</Project>
