@@ -1,0 +1,3 @@
+[submodule "managed-copilot-sdk"]
+	path = managed-copilot-sdk
+	url = https://github.com/patniko/managed-copilot-sdk
